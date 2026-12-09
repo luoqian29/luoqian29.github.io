@@ -1,0 +1,2382 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ren'Py Translator WebUI v1.0 · 使用指南</title>
+  <style>
+    /* =========================================================================
+       Apple Keynote Actionable Guide — 8 Pages (Cover + 6 Steps + Appendix)
+       Zero External Assets · True-Center Axis · Step-by-Step Interactive Stages
+       ========================================================================= */
+    :root {
+      --bg: #f5f5f7;
+      --surface: #ffffff;
+      --surface-soft: #f9f9fb;
+      --surface-subtle: rgba(118, 118, 128, 0.1);
+      --surface-hover: rgba(118, 118, 128, 0.15);
+
+      --text: #1d1d1f;
+      --text-2: #515154;
+      --text-3: #86868b;
+
+      --accent: #0071e3;
+      --accent-soft: rgba(0, 113, 227, 0.09);
+      --accent-text: #0066cc;
+
+      --ok: #1e8e3e;
+      --ok-soft: rgba(30, 142, 62, 0.1);
+      --warn: #b45309;
+      --warn-soft: rgba(180, 83, 9, 0.1);
+      --err: #d93025;
+      --err-soft: rgba(217, 48, 37, 0.09);
+
+      --border: rgba(0, 0, 0, 0.06);
+      --border-strong: rgba(0, 0, 0, 0.11);
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.025), 0 10px 28px rgba(0, 0, 0, 0.04);
+      --pill-shadow: 0 1px 3px rgba(0, 0, 0, 0.09), 0 1px 1px rgba(0, 0, 0, 0.04);
+
+      --btn-bg: #1d1d1f;
+      --btn-bg-hover: #333336;
+      --btn-text: #ffffff;
+
+      --glass: rgba(255, 255, 255, 0.88);
+      --code-bg: #f5f5f7;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      --mono: "SFMono-Regular", "JetBrains Mono", Consolas, monospace;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b0b0d;
+      --surface: #161618;
+      --surface-soft: #1c1c1f;
+      --surface-subtle: rgba(255, 255, 255, 0.08);
+      --surface-hover: rgba(255, 255, 255, 0.14);
+
+      --text: #f5f5f7;
+      --text-2: #c7c7cc;
+      --text-3: #8e8e93;
+
+      --accent: #0a84ff;
+      --accent-soft: rgba(10, 132, 255, 0.17);
+      --accent-text: #64b5ff;
+
+      --ok: #30d158;
+      --ok-soft: rgba(48, 209, 88, 0.15);
+      --warn: #ffd60a;
+      --warn-soft: rgba(255, 214, 10, 0.14);
+      --err: #ff453a;
+      --err-soft: rgba(255, 69, 58, 0.15);
+
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.15);
+      --shadow: 0 2px 10px rgba(0, 0, 0, 0.35), 0 16px 36px rgba(0, 0, 0, 0.28);
+      --pill-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+
+      --btn-bg: #f5f5f7;
+      --btn-bg-hover: #ffffff;
+      --btn-text: #1d1d1f;
+
+      --glass: rgba(22, 22, 24, 0.9);
+      --code-bg: #111113;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+    body {
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 14.5px;
+      line-height: 1.65;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    /* Shell */
+    .shell {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 26px 24px 38px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* True-Center 3-Column Top Bar */
+    .topbar {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 40px;
+      position: relative;
+    }
+    .brand {
+      justify-self: start;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      cursor: pointer;
+      border: 0;
+      background: transparent;
+      color: var(--text);
+      font: inherit;
+      padding: 4px 0;
+      white-space: nowrap;
+    }
+    .brand-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+    .brand-name {
+      font-size: 15.5px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    .brand-ver {
+      font-size: 12px;
+      color: var(--text-3);
+      font-weight: 400;
+    }
+
+    .toc-trigger {
+      justify-self: center;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      height: 32px;
+      padding: 0 14px;
+      border: 0;
+      border-radius: 999px;
+      background: var(--surface-subtle);
+      color: var(--text-2);
+      font: inherit;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.16s ease, color 0.16s ease;
+    }
+    .toc-trigger:hover { background: var(--surface-hover); color: var(--text); }
+    .toc-trigger svg { width: 13px; height: 13px; opacity: 0.65; transition: transform 0.2s var(--ease); }
+    .toc-trigger.open svg { transform: rotate(180deg); }
+
+    .icon-btn {
+      justify-self: end;
+      width: 34px;
+      height: 34px;
+      border: 0;
+      border-radius: 50%;
+      background: transparent;
+      color: var(--text-3);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background-color 0.16s ease, color 0.16s ease;
+    }
+    .icon-btn:hover { background: var(--surface-subtle); color: var(--text); }
+    .icon-btn svg { width: 17px; height: 17px; }
+
+    /* Popover Table of Contents — Pixel-Aligned Directly Beneath Centered Pill */
+    .toc-popover {
+      position: absolute;
+      top: 44px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-6px);
+      width: min(306px, calc(100vw - 48px));
+      padding: 8px;
+      border-radius: 16px;
+      background: var(--glass);
+      backdrop-filter: blur(22px) saturate(160%);
+      -webkit-backdrop-filter: blur(22px) saturate(160%);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow);
+      z-index: 60;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.18s var(--ease), transform 0.2s var(--ease);
+    }
+    .toc-popover.open {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateX(-50%) translateY(0);
+    }
+    .toc-item {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 12px;
+      border: 0;
+      border-radius: 10px;
+      background: transparent;
+      color: var(--text-2);
+      font: inherit;
+      font-size: 13px;
+      text-align: left;
+      cursor: pointer;
+      transition: background-color 0.14s ease, color 0.14s ease;
+    }
+    .toc-item:hover { background: var(--surface-subtle); color: var(--text); }
+    .toc-item.active { background: var(--accent-soft); color: var(--accent-text); font-weight: 600; }
+    .toc-num {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: var(--text-3);
+      width: 24px;
+      flex-shrink: 0;
+    }
+    .toc-item.active .toc-num { color: var(--accent-text); }
+    .toc-group-label {
+      padding: 6px 12px 3px;
+      font-size: 11px;
+      color: var(--text-3);
+      letter-spacing: 0.03em;
+    }
+    .toc-sep { height: 1px; background: var(--border); margin: 6px 8px; }
+    .toc-mode-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 12px;
+      border: 0;
+      border-radius: 10px;
+      background: transparent;
+      color: var(--text-3);
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+    .toc-mode-btn:hover { background: var(--surface-subtle); color: var(--text); }
+
+    /* Book Pages */
+    .book {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .page {
+      display: none;
+      flex-direction: column;
+      gap: 26px;
+    }
+    .page.active {
+      display: flex;
+      animation: pageEnter 0.32s var(--ease);
+    }
+    body.all-mode .book { justify-content: flex-start; gap: 76px; }
+    body.all-mode .page { display: flex; animation: none; }
+    body.all-mode .pager { display: none; }
+
+    @keyframes pageEnter {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Unified Apple Minimalist Page Header — Zero Orphan Wrap */
+    .page-head {
+      text-align: center;
+      margin: 0 auto;
+      max-width: 680px;
+    }
+    .chapter-kicker {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text-3);
+      letter-spacing: 0.015em;
+      margin-bottom: 10px;
+    }
+    .page-title {
+      font-size: clamp(24px, 3.3vw, 31px);
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      line-height: 1.28;
+      color: var(--text);
+      text-wrap: balance;
+    }
+    .page-lead {
+      margin-top: 10px;
+      font-size: 14.5px;
+      color: var(--text-2);
+      line-height: 1.65;
+    }
+
+    /* Single Pure White Interactive Stage */
+    .stage {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 26px 28px;
+      box-shadow: var(--shadow);
+      transition: background-color 0.25s ease, border-color 0.25s ease;
+    }
+    .stage-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .stage-label {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text-3);
+    }
+    .stage-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    /* Unified Slim Action Strip — Real Hands-On Click Path */
+    .action-strip {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 7px 10px;
+      padding: 10px 14px;
+      margin-bottom: 18px;
+      border-radius: 13px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--text-2);
+    }
+    .act-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .act-item strong { color: var(--text); font-weight: 600; }
+    .act-num {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .act-sep {
+      color: var(--text-3);
+      font-size: 13px;
+      opacity: 0.6;
+      user-select: none;
+    }
+
+    /* Apple Segmented Control */
+    .segmented {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: 999px;
+      background: var(--surface-subtle);
+      gap: 2px;
+      flex-wrap: wrap;
+    }
+    .seg-btn {
+      border: 0;
+      background: transparent;
+      color: var(--text-2);
+      font: inherit;
+      font-size: 12.6px;
+      font-weight: 500;
+      padding: 5px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+      white-space: nowrap;
+    }
+    .seg-btn:hover:not(.active) { color: var(--text); }
+    .seg-btn.active {
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: var(--pill-shadow);
+    }
+
+    /* Buttons & Restrained Pill Links */
+    .pill-btn {
+      height: 32px;
+      padding: 0 14px;
+      border: 0;
+      border-radius: 999px;
+      background: var(--btn-bg);
+      color: var(--btn-text);
+      font: inherit;
+      font-size: 12.6px;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color 0.16s ease, transform 0.12s ease, opacity 0.16s ease;
+    }
+    .pill-btn:hover { background: var(--btn-bg-hover); }
+    .pill-btn:active { transform: scale(0.97); }
+    .pill-btn.ghost {
+      background: var(--surface-subtle);
+      color: var(--text);
+    }
+    .pill-btn.ghost:hover { background: var(--surface-hover); }
+    .pill-btn.accent-soft {
+      background: var(--accent-soft);
+      color: var(--accent-text);
+    }
+    .pill-btn.accent-soft:hover { background: rgba(0, 113, 227, 0.15); }
+
+    code {
+      font-family: var(--mono);
+      font-size: 0.88em;
+      padding: 1px 6px;
+      border-radius: 6px;
+      background: var(--surface-subtle);
+      color: var(--text);
+    }
+
+    /* ==================== PAGE 1: COVER (6 MAIN STEPS, PURE WHITESPACE) ==================== */
+    .cover-stage {
+      padding: 44px 28px 38px;
+      text-align: center;
+    }
+    .cover-svg { width: 100%; max-width: 720px; height: auto; display: block; margin: 0 auto; }
+    .flow-line { stroke-dasharray: 6 10; animation: flowMove 1.8s linear infinite; }
+    @keyframes flowMove { to { stroke-dashoffset: -32; } }
+
+    .station-node { cursor: pointer; }
+    .station-node circle.ring { transition: stroke 0.2s ease, stroke-width 0.2s ease, fill 0.2s ease; }
+    .station-node:hover circle.ring, .station-node.active circle.ring {
+      stroke: var(--accent);
+      stroke-width: 2.2;
+      fill: var(--accent-soft);
+    }
+    .cover-preview {
+      margin: 26px auto 0;
+      max-width: 540px;
+      min-height: 28px;
+      font-size: 14px;
+      color: var(--text-2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ==================== PAGE 2: STEP 1 AI API KEY SETUP ==================== */
+    .api-card {
+      border-radius: 16px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .api-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .api-title-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .mini-switch {
+      width: 34px;
+      height: 20px;
+      border-radius: 999px;
+      background: var(--accent);
+      position: relative;
+      flex-shrink: 0;
+    }
+    .mini-switch::after {
+      content: "";
+      position: absolute;
+      top: 2px;
+      right: 2px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #ffffff;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+    }
+    .api-name { font-size: 14.5px; font-weight: 600; color: var(--text); }
+    .pulse-btn {
+      height: 32px;
+      padding: 0 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      font: inherit;
+      font-size: 12.5px;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      transition: border-color 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+    }
+    .pulse-btn:hover { border-color: var(--accent); color: var(--accent-text); }
+    .pulse-btn.ok { border-color: transparent; background: var(--ok-soft); color: var(--ok); }
+    .pulse-btn.err { border-color: transparent; background: var(--err-soft); color: var(--err); }
+    .pulse-btn svg { width: 15px; height: 15px; }
+
+    .api-fields {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .api-field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .api-field.full { grid-column: 1 / -1; }
+    .api-field label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--text-3);
+      font-weight: 500;
+    }
+    .api-readonly {
+      height: 36px;
+      padding: 0 12px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--mono);
+      font-size: 12.3px;
+      color: var(--text-2);
+    }
+    .api-readonly span.tag { font-family: var(--font); font-size: 11px; color: var(--ok); }
+    .api-key-row {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .api-input {
+      flex: 1;
+      height: 38px;
+      padding: 0 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      font-family: var(--mono);
+      font-size: 13px;
+      outline: none;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .api-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+    .api-input.ok { border-color: var(--ok); }
+    .api-input.err { border-color: var(--err); }
+    .api-status-msg {
+      font-size: 12.4px;
+      color: var(--text-3);
+    }
+    .api-status-msg:empty { display: none; }
+    .api-status-msg.ok { color: var(--ok); font-weight: 500; }
+    .api-status-msg.err { color: var(--err); font-weight: 500; }
+
+    /* ==================== PAGE 3: UNPACK ANIMATION ==================== */
+    .unpack-scene {
+      display: grid;
+      grid-template-columns: 1fr auto 1.15fr;
+      gap: 18px;
+      align-items: center;
+      min-height: 196px;
+    }
+    .drop-box {
+      border: 1.5px dashed var(--border-strong);
+      border-radius: 16px;
+      padding: 24px 16px;
+      text-align: center;
+      background: var(--surface-soft);
+      transition: border-color 0.3s var(--ease), background-color 0.3s var(--ease);
+    }
+    .drop-box.lit {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .file-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 14px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--pill-shadow);
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .step-arrow {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+      color: var(--text-3);
+      font-size: 11.5px;
+    }
+    .out-tree { display: flex; flex-direction: column; gap: 10px; }
+    .out-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      font-size: 13px;
+      opacity: 0.25;
+      transform: translateX(-10px);
+      transition: opacity 0.42s var(--ease), transform 0.42s var(--ease);
+    }
+    .out-row.show { opacity: 1; transform: translateX(0); }
+    .out-row.isolated { border-style: dashed; color: var(--text-3); }
+    .out-meta { font-size: 12px; color: var(--text-3); font-family: var(--mono); }
+    .out-row.show .out-meta.ok { color: var(--ok); }
+
+    /* ==================== PAGE 4: NAMES COPY-AI-PASTE ==================== */
+    .wish-stage-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 16px;
+      align-items: stretch;
+    }
+    .mini-sheet {
+      border-radius: 15px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .mini-sheet-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--text-3);
+      font-weight: 500;
+    }
+    .name-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      align-items: center;
+      padding: 8px 11px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 13px;
+    }
+    .name-target { color: var(--text-3); transition: color 0.3s ease; }
+    .name-target.filled { color: var(--text); font-weight: 500; }
+    .name-target.locked { color: var(--accent-text); font-family: var(--mono); font-size: 12px; }
+
+    .ai-bubble {
+      border-radius: 15px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: border-color 0.3s ease;
+    }
+    .ai-bubble.active { border-color: var(--accent); }
+    .ai-msg {
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 12.6px;
+      line-height: 1.65;
+      color: var(--text-2);
+      min-height: 108px;
+      white-space: pre-line;
+      font-family: var(--mono);
+    }
+    .out-pills {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      opacity: 0.28;
+      transition: opacity 0.35s ease;
+    }
+    .out-pills.ready { opacity: 1; }
+    .soft-tag {
+      font-size: 12px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: var(--ok-soft);
+      color: var(--ok);
+      font-weight: 500;
+    }
+
+    /* ==================== PAGE 5: FONTS & BILINGUAL ==================== */
+    .vn-frame {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      padding: 22px 24px 20px;
+      background: linear-gradient(160deg, #161822 0%, #1d2030 60%, #141720 100%);
+      color: #f5f5f7;
+      min-height: 224px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .vn-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.48);
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .vn-overlay-pill {
+      display: inline-flex;
+      align-items: center;
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.82);
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.09);
+      transition: opacity 0.25s ease;
+    }
+    .vn-dialog {
+      margin-top: 32px;
+      padding: 18px 22px;
+      border-radius: 14px;
+      background: rgba(11, 12, 18, 0.76);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+    }
+    .vn-name { font-size: 13px; font-weight: 600; color: #64b5ff; margin-bottom: 6px; }
+    .vn-cn { font-size: 18px; line-height: 1.5; color: #ffffff; }
+    .vn-cn.garbled { letter-spacing: 0.18em; color: #ff8a80; font-family: var(--mono); }
+    .vn-cn.style-kai { font-family: "KaiTi", "STKaiti", serif; font-size: 19.5px; }
+    .vn-cn.style-round { font-family: "PingFang SC", "Microsoft YaHei", sans-serif; font-weight: 500; }
+    .vn-en { margin-top: 6px; font-size: 13px; color: #8e8e93; }
+    .vn-en.native-serif { font-family: Georgia, "Times New Roman", serif; }
+
+    /* ==================== PAGE 6: EXTRACT & BATCH TRANSLATE ==================== */
+    .eng-pane, .qa-pane, .app-pane { display: none; }
+    .eng-pane.active, .qa-pane.active, .app-pane.active { display: block; animation: fadeSoft 0.24s ease; }
+    @keyframes fadeSoft { from { opacity: 0; } to { opacity: 1; } }
+
+    .extract-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .ext-card {
+      padding: 15px;
+      border-radius: 14px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: border-color 0.25s ease, transform 0.35s var(--ease), opacity 0.35s var(--ease);
+    }
+    .ext-card.highlight { border-color: var(--accent); }
+    .ext-card small { font-size: 11.5px; color: var(--text-3); font-family: var(--mono); }
+    .ext-card strong { font-size: 13.8px; font-weight: 600; }
+    .ext-card p { font-size: 12.5px; color: var(--text-2); line-height: 1.56; }
+
+    .ckpt-box {
+      padding: 20px 22px;
+      border-radius: 16px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+    }
+    .ckpt-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .ckpt-big {
+      font-size: 32px;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      font-variant-numeric: tabular-nums;
+    }
+    .ckpt-track {
+      height: 8px;
+      border-radius: 999px;
+      background: var(--surface-subtle);
+      overflow: hidden;
+    }
+    .ckpt-fill {
+      height: 100%;
+      width: 62%;
+      border-radius: 999px;
+      background: var(--accent);
+      transition: width 0.35s var(--ease), background-color 0.25s ease;
+    }
+    .ckpt-fill.paused { background: var(--warn); }
+    .ckpt-stats {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--text-2);
+    }
+
+    /* ==================== PAGE 7: RESCUE & QA ==================== */
+    .rerun-box {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 16px;
+      align-items: center;
+    }
+    .rerun-card {
+      padding: 17px;
+      border-radius: 14px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+    }
+    .rerun-card small { display: block; font-size: 11.5px; color: var(--text-3); margin-bottom: 6px; }
+    .rerun-card strong { display: block; font-size: 14px; margin-bottom: 6px; }
+    .rerun-card p { font-size: 12.6px; color: var(--text-2); }
+
+    .err-steps {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .err-step-card {
+      padding: 12px;
+      border-radius: 13px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+    .err-step-card.active { background: var(--surface); border-color: var(--accent); }
+    .err-step-card small { display: block; font-size: 11px; color: var(--text-3); margin-bottom: 3px; font-family: var(--mono); }
+    .err-step-card strong { display: block; font-size: 12.6px; font-weight: 600; }
+    .err-preview {
+      margin-top: 12px;
+      padding: 14px 16px;
+      border-radius: 13px;
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      font-family: var(--mono);
+      font-size: 12.4px;
+      line-height: 1.65;
+      color: var(--text-2);
+      white-space: pre-wrap;
+    }
+
+    .qa-list { display: flex; flex-direction: column; gap: 10px; }
+    .qa-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 16px;
+      border-radius: 13px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      transition: border-color 0.3s ease, background-color 0.3s ease;
+    }
+    .qa-row.fixed { border-color: transparent; background: var(--ok-soft); }
+    .qa-code { font-family: var(--mono); font-size: 13px; color: var(--text); }
+    .hl-bad { padding: 1px 5px; border-radius: 5px; background: var(--err-soft); color: var(--err); font-weight: 600; }
+    .hl-good { padding: 1px 5px; border-radius: 5px; background: var(--ok-soft); color: var(--ok); font-weight: 600; }
+    .qa-tag { font-size: 12px; color: var(--text-3); white-space: nowrap; }
+    .qa-row.fixed .qa-tag { color: var(--ok); font-weight: 500; }
+
+    /* ==================== PAGE 8: APPENDIX (SAFE EDITOR · GAME UPDATE · EXTRAS) ==================== */
+    .ed-sub-hint {
+      font-size: 12.4px;
+      color: var(--text-3);
+      margin-bottom: 12px;
+    }
+    .ed-table { display: flex; flex-direction: column; gap: 10px; }
+    .ed-row {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 12px;
+      align-items: center;
+      padding: 11px 14px;
+      border-radius: 14px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+    }
+    .ed-src {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--mono);
+      font-size: 12.5px;
+      color: var(--text-3);
+      user-select: none;
+    }
+    .ed-src svg { width: 13px; height: 13px; flex-shrink: 0; opacity: 0.7; }
+    .ed-input-wrap { display: flex; flex-direction: column; gap: 5px; }
+    .ed-input {
+      width: 100%;
+      height: 36px;
+      padding: 0 12px;
+      border-radius: 9px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      font: inherit;
+      font-size: 13.5px;
+      outline: none;
+      transition: border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .ed-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+    .ed-input.has-warn { border-color: var(--err); }
+    .ed-hint { font-size: 11.8px; color: var(--text-3); min-height: 18px; }
+    .ed-hint.err { color: var(--err); }
+    .ed-hint.info { color: var(--accent-text); }
+    .ed-hint.ok { color: var(--ok); }
+    .ed-foot {
+      margin-top: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .upd-step { opacity: 0.35; transform: translateY(6px); }
+    .upd-step.show { opacity: 1; transform: translateY(0); }
+    .upd-bar-box {
+      margin-top: 15px;
+      padding: 15px 18px;
+      border-radius: 14px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+    }
+    .bar-seg-track {
+      height: 10px;
+      border-radius: 999px;
+      background: var(--surface-subtle);
+      overflow: hidden;
+      display: flex;
+    }
+    .bar-seg-old { height: 100%; width: 0%; background: var(--accent); transition: width 0.75s var(--ease); }
+    .bar-seg-new { height: 100%; width: 0%; background: var(--ok); transition: width 0.65s var(--ease) 0.25s; }
+    .upd-bar-meta {
+      margin-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 12.4px;
+      color: var(--text-2);
+    }
+    .upd-fallback {
+      margin-top: 10px;
+      font-size: 12px;
+      color: var(--text-3);
+    }
+
+    .extra-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .extra-item {
+      padding: 13px 14px;
+      border-radius: 13px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+    }
+    .extra-item strong { display: block; font-size: 13.4px; font-weight: 600; margin-bottom: 4px; }
+    .extra-item p { font-size: 12.2px; color: var(--text-2); line-height: 1.5; }
+    .data-keep-card {
+      margin-top: 12px;
+      padding: 15px 18px;
+      border-radius: 14px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .data-keep-card strong { font-size: 13.6px; display: block; margin-bottom: 2px; }
+    .data-keep-card p { font-size: 12.4px; color: var(--text-2); }
+
+    /* Minimal Apple Gallery Pager (Pure Arrows + Centered Dots) */
+    .pager {
+      margin-top: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+    }
+    .arrow-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 0;
+      background: var(--surface-subtle);
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background-color 0.16s ease, transform 0.12s ease, opacity 0.16s ease;
+    }
+    .arrow-btn:hover:not(:disabled) { background: var(--surface-hover); }
+    .arrow-btn:active:not(:disabled) { transform: scale(0.94); }
+    .arrow-btn:disabled { opacity: 0.28; cursor: default; }
+    .arrow-btn svg { width: 16px; height: 16px; }
+
+    .dots {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      border: 0;
+      padding: 0;
+      background: var(--border-strong);
+      cursor: pointer;
+      transition: width 0.25s var(--ease), background-color 0.2s ease;
+    }
+    .dot:hover { background: var(--text-3); }
+    .dot.active { width: 22px; background: var(--text); }
+
+    /* Quiet Author Signature Below Pager */
+    .quiet-footer {
+      margin-top: 22px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-3);
+    }
+    .quiet-footer a { color: var(--text-2); text-decoration: none; }
+    .quiet-footer a:hover { color: var(--accent-text); }
+
+    @media (max-width: 720px) {
+      .shell { padding: 20px 16px 34px; }
+      .topbar { margin-bottom: 28px; }
+      .brand-ver { display: none; }
+      .stage { padding: 20px 18px; }
+      .api-fields, .unpack-scene, .wish-stage-grid, .extract-grid, .rerun-box, .ed-row, .extra-grid { grid-template-columns: 1fr; }
+      .step-arrow { flex-direction: row; justify-content: center; }
+      .err-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+    }
+    @media print {
+      .topbar, .pager { display: none !important; }
+      .page { display: flex !important; break-inside: avoid; margin-bottom: 36px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <!-- True-Center 3-Column Top Bar -->
+    <header class="topbar">
+      <button type="button" class="brand" id="homeBtn" title="回到概览">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">Ren'Py Translator</span>
+        <span class="brand-ver">v1.0</span>
+      </button>
+
+      <button type="button" class="toc-trigger" id="tocBtn" aria-expanded="false" aria-haspopup="true">
+        <span id="tocLabel">01 / 08 · 概览</span>
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg>
+      </button>
+
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="切换浅色或深色主题" title="切换外观">
+        <svg id="themeSvg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+
+      <div class="toc-popover" id="tocPopover" role="menu">
+        <div id="tocItems"></div>
+        <div class="toc-sep"></div>
+        <button type="button" class="toc-mode-btn" id="viewModeBtn">
+          <span>切换全览模式（检索 / 打印）</span>
+          <span id="viewModeState">翻页</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Book Pages (8 Pages: Cover + 6 Actionable Main Steps + 1 Appendix) -->
+    <main class="book" id="bookRoot">
+
+      <!-- ==================== PAGE 1: COVER ==================== -->
+      <article class="page active" data-page="0" data-name="概览" data-group="main">
+        <div class="page-head">
+          <div class="chapter-kicker">使用指南 · 六步实操</div>
+          <h1 class="page-title">从解包到进游戏，<br />一站完成 Ren'Py 汉化。</h1>
+          <p class="page-lead">配好密钥、按顺序走完下面六步，新手也能独立做出中文汉化。</p>
+        </div>
+
+        <div class="stage cover-stage">
+          <svg class="cover-svg" viewBox="0 0 720 112" role="img" aria-label="六步主线汉化流程">
+            <line x1="60" y1="44" x2="660" y2="44" stroke="var(--border-strong)" stroke-width="1.6" />
+            <line class="flow-line" x1="60" y1="44" x2="660" y2="44" stroke="var(--accent)" stroke-width="2" />
+
+            <g class="station-node active" data-jump="1" data-tip="第 1 步：在左侧「AI 翻译」给默认硅基流动贴入 API Key 并测通。">
+              <circle class="ring" cx="60" cy="44" r="19" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.5" />
+              <text x="60" y="49" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--text)">01</text>
+              <text x="60" y="88" text-anchor="middle" font-size="12.5" font-weight="500" fill="var(--text)">配置密钥</text>
+            </g>
+
+            <g class="station-node" data-jump="2" data-tip="第 2 步：拖入游戏 EXE 点击「解包」，拆开 .rpa 并反编译 .rpyc。">
+              <circle class="ring" cx="180" cy="44" r="19" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.5" />
+              <text x="180" y="49" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--text)">02</text>
+              <text x="180" y="88" text-anchor="middle" font-size="12.5" font-weight="500" fill="var(--text)">游戏解包</text>
+            </g>
+
+            <g class="station-node" data-jump="3" data-tip="第 3 步：抽出全员人名发给 AI 翻好贴回，生成 name.rpy 与译名表。">
+              <circle class="ring" cx="300" cy="44" r="19" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.5" />
+              <text x="300" y="49" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--text)">03</text>
+              <text x="300" y="88" text-anchor="middle" font-size="12.5" font-weight="500" fill="var(--text)">人名提取</text>
+            </g>
+
+            <g class="station-node" data-jump="4" data-tip="第 4 步：拖入游戏 EXE 点击「注入」，提前写入字体与双语模板。">
+              <circle class="ring" cx="420" cy="44" r="19" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.5" />
+              <text x="420" y="49" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--text)">04</text>
+              <text x="420" y="88" text-anchor="middle" font-size="12.5" font-weight="500" fill="var(--text)">语言字体</text>
+            </g>
+
+            <g class="station-node" data-jump="5" data-tip="第 5 步：跑「官方提取」（可选补抽 UI），拖入翻译工作台点「开始翻译」。">
+              <circle class="ring" cx="540" cy="44" r="19" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.5" />
+              <text x="540" y="49" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--text)">05</text>
+              <text x="540" y="88" text-anchor="middle" font-size="12.5" font-weight="500" fill="var(--text)">提取翻译</text>
+            </g>
+
+            <g class="station-node" data-jump="6" data-tip="第 6 步：补齐零星报错并跑一次「译文质检 → 修复」，直接进游戏畅玩。">
+              <circle class="ring" cx="660" cy="44" r="19" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.5" />
+              <text x="660" y="49" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--text)">06</text>
+              <text x="660" y="88" text-anchor="middle" font-size="12.5" font-weight="500" fill="var(--text)">排错质检</text>
+            </g>
+          </svg>
+
+          <div class="cover-preview" id="coverPreview">
+            第 1 步：在左侧「AI 翻译」给默认硅基流动贴入 API Key 并测通。
+          </div>
+        </div>
+      </article>
+
+      <!-- ==================== PAGE 2: STEP 1 AI API KEY SETUP ==================== -->
+      <article class="page" data-page="1" data-name="配置密钥" data-group="main">
+        <div class="page-head">
+          <div class="chapter-kicker">第一步 · 左侧栏 → AI 翻译</div>
+          <h2 class="page-title">填上 API 密钥，三秒测通。</h2>
+          <p class="page-lead">软件已默认预置硅基流动接口与模型，只需贴入密钥即可开跑。</p>
+        </div>
+
+        <div class="stage">
+          <div class="stage-bar">
+            <div class="stage-actions">
+              <a class="pill-btn accent-soft" href="https://cloud.siliconflow.cn/i/f3XyeSQQ" target="_blank" rel="noopener noreferrer">注册硅基流动 ↗</a>
+              <a class="pill-btn ghost" href="https://luoqian29.github.io/p/api/" target="_blank" rel="noopener noreferrer">免费额度说明 ↗</a>
+            </div>
+            <button type="button" class="pill-btn ghost" id="apiDemoBtn">一键试填</button>
+          </div>
+
+          <div class="action-strip">
+            <span class="act-item"><span class="act-num">1</span>展开 <strong>硅基流动</strong></span>
+            <span class="act-sep">›</span>
+            <span class="act-item"><span class="act-num">2</span>粘贴 <strong>API Key</strong></span>
+            <span class="act-sep">›</span>
+            <span class="act-item"><span class="act-num">3</span>点右侧心跳图标测通变绿</span>
+          </div>
+
+          <div class="api-card">
+            <div class="api-head">
+              <div class="api-title-group">
+                <span class="mini-switch" aria-hidden="true"></span>
+                <span class="api-name">硅基流动 (SiliconFlow)</span>
+              </div>
+              <button type="button" class="pulse-btn" id="apiTestBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                <span id="apiTestLabel">测试连接</span>
+              </button>
+            </div>
+
+            <div class="api-fields">
+              <div class="api-field">
+                <label><span>接口地址 (Base URL)</span></label>
+                <div class="api-readonly">
+                  <span>https://api.siliconflow.cn/v1</span>
+                  <span class="tag">已填好</span>
+                </div>
+              </div>
+              <div class="api-field">
+                <label><span>默认模型</span></label>
+                <div class="api-readonly">
+                  <span>deepseek-ai/DeepSeek-V3</span>
+                  <span class="tag">已填好</span>
+                </div>
+              </div>
+              <div class="api-field full">
+                <label for="apiKeyInput"><span>API Key</span></label>
+                <div class="api-key-row">
+                  <input type="text" class="api-input" id="apiKeyInput" placeholder="粘贴 sk- 开头的密钥…" autocomplete="off" />
+                </div>
+              </div>
+            </div>
+
+            <div class="api-status-msg" id="apiStatusMsg"></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ==================== PAGE 3: STEP 2 UNPACK ==================== -->
+      <article class="page" data-page="2" data-name="游戏解包" data-group="main">
+        <div class="page-head">
+          <div class="chapter-kicker">第二步 · 工具箱 → 游戏解包</div>
+          <h2 class="page-title">把游戏脚本摊开出来。</h2>
+          <p class="page-lead">拖入游戏程序，自动拆包反编译并隔离损坏脚本。</p>
+        </div>
+
+        <div class="stage">
+          <div class="stage-bar">
+            <span class="stage-label" id="unpackStatus">拖入游戏 EXE 自动检测版本</span>
+            <button type="button" class="pill-btn ghost" id="unpackReplayBtn">重播</button>
+          </div>
+
+          <div class="action-strip">
+            <span class="act-item"><span class="act-num">1</span>拖入游戏 <strong>.exe</strong></span>
+            <span class="act-sep">›</span>
+            <span class="act-item"><span class="act-num">2</span>点击 <strong>解包</strong></span>
+            <span class="act-sep">›</span>
+            <span class="act-item"><span class="act-num">3</span>损坏脚本一键隔离</span>
+          </div>
+
+          <div class="unpack-scene">
+            <div class="drop-box" id="unpackDropBox">
+              <div class="file-chip">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/></svg>
+                <span>MyGame.exe</span>
+              </div>
+              <div style="margin-top:12px;font-size:12px;color:var(--text-3);">自动识别 Ren'Py v7 / v8</div>
+            </div>
+
+            <div class="step-arrow">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              <span>解包</span>
+            </div>
+
+            <div class="out-tree">
+              <div class="out-row" id="uRow1">
+                <span>1. 解开 archive.rpa 资源归档</span>
+                <span class="out-meta ok">已完成</span>
+              </div>
+              <div class="out-row" id="uRow2">
+                <span>2. 反编译 .rpyc → 可读 .rpy 脚本</span>
+                <span class="out-meta ok">42 个脚本</span>
+              </div>
+              <div class="out-row isolated" id="uRow3">
+                <span>3. 损坏脚本一键移出隔离</span>
+                <span class="out-meta">1 个已跳过</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ==================== PAGE 4: STEP 3 NAMES ==================== -->
+      <article class="page" data-page="3" data-name="人名提取" data-group="main">
+        <div class="page-head">
+          <div class="chapter-kicker">第三步 · 补丁工坊 → 人名提取</div>
+          <h2 class="page-title">先把角色人名定下来。</h2>
+          <p class="page-lead">复制给任意 AI 翻好贴回，补丁与译名表一步到位。</p>
+        </div>
+
+        <div class="stage">
+          <div class="stage-bar">
+            <div class="segmented" id="nameStepSeg">
+              <button type="button" class="seg-btn active" data-nstep="0">1. 提取人名</button>
+              <button type="button" class="seg-btn" data-nstep="1">2. 复制给 AI</button>
+              <button type="button" class="seg-btn" data-nstep="2">3. 贴回生成</button>
+            </div>
+            <button type="button" class="pill-btn ghost" id="nameAutoBtn">自动演示</button>
+          </div>
+
+          <div class="action-strip">
+            <span class="act-item"><span class="act-num">1</span>拖入目录点 <strong>提取人名</strong></span>
+            <span class="act-sep">›</span>
+            <span class="act-item"><span class="act-num">2</span><strong>复制原文</strong> 给 AI 或 <strong>AI 预翻</strong></span>
+            <span class="act-sep">›</span>
+            <span class="act-item"><span class="act-num">3</span><strong>粘贴译文</strong> → <strong>生成补丁</strong> 与 <strong>导出表格</strong></span>
+          </div>
+
+          <div class="wish-stage-grid">
+            <div class="mini-sheet">
+              <div class="mini-sheet-title">
+                <span>人名提取</span>
+                <span style="font-family:var(--mono);">tl/chinese ⌄</span>
+              </div>
+              <div class="name-row">
+                <span>Alice</span>
+                <span class="name-target" id="nt1">待填写…</span>
+              </div>
+              <div class="name-row">
+                <span>Tyler</span>
+                <span class="name-target" id="nt2">待填写…</span>
+              </div>
+              <div class="name-row">
+                <span>Dr. Mercer</span>
+                <span class="name-target" id="nt3">待填写…</span>
+              </div>
+              <div class="name-row">
+                <span>[player]</span>
+                <span class="name-target locked">[player] · 自动保护</span>
+              </div>
+            </div>
+
+            <div class="ai-bubble" id="nameAiBubble">
+              <div class="mini-sheet-title">
+                <span id="nameAiTitle">第 1 步 · 扫描角色名</span>
+                <span id="nameAiHint">多 tl 目录可切换</span>
+              </div>
+              <div class="ai-msg" id="nameAiMsg"></div>
+              <div class="out-pills" id="nameOutPills">
+                <span class="soft-tag">已生成 name.rpy</span>
+                <span class="soft-tag">已导出 译名.xlsx</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ==================== PAGE 5: STEP 4 FONTS & BILINGUAL ==================== -->
+      <article class="page" data-page="4" data-name="语言字体" data-group="main">
+        <div class="page-head">
+          <div class="chapter-kicker">第四步 · 补丁工坊 → 语言字体</div>
+          <h2 class="page-title">提前打入字体与双语模板。</h2>
+          <p class="page-lead">写入字体与系统菜单模板，免去后续重复抽取系统词条。</p>
+        </div>
+
+        <div class="stage">
+          <div class="stage-bar">
+            <div class="segmented" id="vnModeSeg">
+              <button type="button" class="seg-btn" data-vmode="before">注入前</button>
+              <button type="button" class="seg-btn active" data-vmode="native">双语原字</button>
+              <button type="button" class="seg-btn" data-vmode="unified">双语统一</button>
+              <button type="button" class="seg-btn" data-vmode="cn">纯中文</button>
+              <button type="button" class="seg-btn" data-vmode="lite">极简版</button>
+            </div>
+            <div class="segmented" id="vnFontSeg">
+              <button type="button" class="seg-btn active" data-vfont="kai">正楷</button>
+              <button type="button" class="seg-btn" data-vfont="round">正圆</button>
+            </div>
+          </div>
+
+          <div class="action-strip">
+            <span class="act-item"><span class="act-num">1</span>拖入游戏 <strong>.exe</strong></span>
+            <span class="act-sep">›</span>
+            <span class="act-item"><span class="act-num">2</span>选 <strong>完整版</strong> 或 <strong>极简版</strong></span>
+            <span class="act-sep">›</span>
+            <span class="act-item"><span class="act-num">3</span>点击 <strong>注入</strong></span>
+          </div>
+
+          <div class="vn-frame">
+            <div class="vn-top">
+              <span>游戏内实机效果预览</span>
+              <span class="vn-overlay-pill" id="vnOverlayPill">完整版浮层：简体中文 · 正楷 · 双语（原版字体）</span>
+            </div>
+
+            <div class="vn-dialog">
+              <div class="vn-name" id="vnSpeaker">爱丽丝</div>
+              <div class="vn-cn style-kai" id="vnCn">提前把字体和双语打进去，等会译完打开游戏就是中文。</div>
+              <div class="vn-en native-serif" id="vnEn">With fonts and bilingual templates ready, the game launches straight in Chinese.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ==================== PAGE 6: STEP 5 EXTRACT & TRANSLATE ==================== -->
+      <article class="page" data-page="5" data-name="提取与翻译" data-group="main">
+        <div class="page-head">
+          <div class="chapter-kicker">第五步 · 官方提取 → 翻译工作台</div>
+          <h2 class="page-title">官方提取，送进工作台开翻。</h2>
+          <p class="page-lead">人名与字体均已就位，这里直接提取对白并批量翻译。</p>
+        </div>
+
+        <div class="stage">
+          <div class="stage-bar">
+            <div class="segmented" id="engSeg">
+              <button type="button" class="seg-btn active" data-epanel="extract">提取与送翻</button>
+              <button type="button" class="seg-btn" data-epanel="rr">多 Key 并行</button>
+              <button type="button" class="seg-btn" data-epanel="failover">限速自动切换</button>
+              <button type="button" class="seg-btn" data-epanel="resume">断电续翻</button>
+            </div>
+            <span class="stage-label" id="engTip">已有人名与系统菜单自动跳过</span>
+          </div>
+
+          <!-- Pane 1: Official Extract + Optional Text Extract -> Workbench -->
+          <div class="eng-pane active" id="engExtractPane">
+            <div class="extract-grid">
+              <div class="ext-card">
+                <small>STEP 01 · 必做</small>
+                <strong>工具箱 → 官方提取</strong>
+                <p>拖入游戏 EXE 点「提取」，自动跳过已存在的 <code>name.rpy</code> 与 <code>common.rpy</code>。</p>
+              </div>
+              <div class="ext-card">
+                <small>STEP 02 · 可选推荐</small>
+                <strong>工具箱 → 提取文本</strong>
+                <p>官方提取后顺手跑一次，把按钮、通知、提示等漏抽界面文本补进目录。</p>
+              </div>
+              <div class="ext-card highlight">
+                <small>STEP 03 · 批量开跑</small>
+                <strong>拖入翻译工作台</strong>
+                <p>把整个 <code>tl/chinese</code> 拖入工作台 RPY 目录，挂上 <code>译名.xlsx</code> 点「开始翻译」。</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pane 2 & 3: Multi-Key & Failover SVG -->
+          <div class="eng-pane" id="engSvgPanel">
+            <svg viewBox="0 0 740 186" style="width:100%;height:auto;display:block;" role="img" aria-label="AI 翻译多通道调度">
+              <rect x="10" y="56" width="160" height="74" rx="14" fill="var(--surface-soft)" stroke="var(--border-strong)" stroke-width="1.3" />
+              <text x="90" y="88" text-anchor="middle" font-size="13.5" font-weight="600" fill="var(--text)">翻译批次队列</text>
+              <text x="90" y="108" text-anchor="middle" font-size="11.5" fill="var(--text-3)">RPM / RPS / TPM 控速</text>
+
+              <path id="ep1" class="flow-line" d="M170 84 C270 84 300 36 410 36" fill="none" stroke="var(--accent)" stroke-width="2.2" />
+              <path id="ep2" class="flow-line" d="M170 93 C270 93 300 93 410 93" fill="none" stroke="var(--accent)" stroke-width="2.2" />
+              <path id="ep3" class="flow-line" d="M170 102 C270 102 300 150 410 150" fill="none" stroke="var(--accent)" stroke-width="2.2" />
+
+              <g>
+                <rect x="410" y="12" width="318" height="48" rx="12" fill="var(--surface-soft)" stroke="var(--border-strong)" stroke-width="1.2" />
+                <circle id="ed1" cx="432" cy="36" r="4.5" fill="var(--ok)" />
+                <text x="448" y="34" font-size="13" font-weight="600" fill="var(--text)">Key 1 · 硅基流动主力</text>
+                <text id="es1" x="448" y="50" font-size="11.5" fill="var(--text-3)">正常并发处理中</text>
+              </g>
+              <g>
+                <rect x="410" y="69" width="318" height="48" rx="12" fill="var(--surface-soft)" stroke="var(--border-strong)" stroke-width="1.2" />
+                <circle id="ed2" cx="432" cy="93" r="4.5" fill="var(--ok)" />
+                <text x="448" y="91" font-size="13" font-weight="600" fill="var(--text)">Key 2 · DeepSeek / Gemini</text>
+                <text id="es2" x="448" y="107" font-size="11.5" fill="var(--text-3)">同步轮询分担请求</text>
+              </g>
+              <g>
+                <rect x="410" y="126" width="318" height="48" rx="12" fill="var(--surface-soft)" stroke="var(--border-strong)" stroke-width="1.2" />
+                <circle id="ed3" cx="432" cy="150" r="4.5" fill="var(--ok)" />
+                <text x="448" y="148" font-size="13" font-weight="600" fill="var(--text)">Key 3 · 自定义 OpenAI 兼容</text>
+                <text id="es3" x="448" y="164" font-size="11.5" fill="var(--text-3)">同步轮询分担请求</text>
+              </g>
+            </svg>
+          </div>
+
+          <!-- Pane 4: Checkpoint Resume -->
+          <div class="eng-pane" id="engResumePanel">
+            <div class="ckpt-box">
+              <div class="ckpt-top">
+                <div>
+                  <div style="font-size:12px;color:var(--text-3);margin-bottom:2px;">按批次实时写入 · 随时可停</div>
+                  <div class="ckpt-big" id="ckptPct">62%</div>
+                </div>
+                <button type="button" class="pill-btn" id="ckptToggleBtn">模拟意外关闭</button>
+              </div>
+              <div class="ckpt-track"><div class="ckpt-fill" id="ckptFill"></div></div>
+              <div class="ckpt-stats">
+                <span id="ckptState">正在逐批写入译文 · 本地 SQLite 检查点持续保存</span>
+                <span style="color:var(--ok);font-weight:500;">重复消耗 Token：0 条</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ==================== PAGE 7: STEP 6 RESCUE & QA (MAIN LINE COMPLETE) ==================== -->
+      <article class="page" data-page="6" data-name="排错与质检" data-group="main">
+        <div class="page-head">
+          <div class="chapter-kicker">第六步 · 排错回填与译文质检</div>
+          <h2 class="page-title">修完报错并质检，即可进游戏。</h2>
+          <p class="page-lead">主线到此完成，补齐零星报错并做一次清理即可打开畅玩。</p>
+        </div>
+
+        <div class="stage">
+          <div class="stage-bar">
+            <div class="segmented" id="qaModeSeg">
+              <button type="button" class="seg-btn active" data-qmode="rerun">免费重拖续翻</button>
+              <button type="button" class="seg-btn" data-qmode="error">报错提取回填</button>
+              <button type="button" class="seg-btn" data-qmode="clean">译文质检清理</button>
+            </div>
+            <button type="button" class="pill-btn" id="qaRunBtn" style="display:none;">运行一键清理</button>
+          </div>
+
+          <div class="action-strip">
+            <span class="act-item"><span class="act-num">1</span>有报错：重拖续翻 或 <strong>报错提取 → AI 修 → 译文回填</strong></span>
+            <span class="act-sep">›</span>
+            <span class="act-item"><span class="act-num">2</span><strong>译文质检</strong> 拖入目录点 <strong>修复</strong></span>
+            <span class="act-sep">›</span>
+            <span class="act-item"><span class="act-num">3</span>双击游戏 EXE 畅玩中文</span>
+          </div>
+
+          <!-- Mode 1: Free/Unlimited Re-drop -->
+          <div class="qa-pane active" id="qaRerunPane">
+            <div class="rerun-box">
+              <div class="rerun-card">
+                <small>省心流 · 免费或无限额度模型</small>
+                <strong>保持「跳过已翻译」开启</strong>
+                <p>运行日志若出现零星失败条目，直接把 <code>tl/chinese</code> 再拖回工作台点一次「开始翻译」。</p>
+              </div>
+              <div class="step-arrow">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                <span>自动补齐</span>
+              </div>
+              <div class="rerun-card">
+                <small>主线完成</small>
+                <strong style="color:var(--ok);">只重跑漏掉的那几句</strong>
+                <p>已翻内容全部跳过不重跑，补齐后双击游戏 EXE 打开就是完整中文。</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mode 2: High-Quality Error Extract -> AI -> Inject -->
+          <div class="qa-pane" id="qaErrorPane">
+            <div class="err-steps" id="errSteps">
+              <div class="err-step-card active" data-estep="0"><small>STEP 01</small><strong>从运行日志导入</strong></div>
+              <div class="err-step-card" data-estep="1"><small>STEP 02</small><strong>抽出待修任务</strong></div>
+              <div class="err-step-card" data-estep="2"><small>STEP 03</small><strong>发给 AI 修复</strong></div>
+              <div class="err-step-card" data-estep="3"><small>STEP 04</small><strong>译文回填进游戏</strong></div>
+            </div>
+            <div class="err-preview" id="errPreview"></div>
+          </div>
+
+          <!-- Mode 3: QA Auto-Clean -->
+          <div class="qa-pane" id="qaCleanPane">
+            <div class="qa-list">
+              <div class="qa-row" id="qaR1">
+                <div class="qa-code" id="qaC1">"好感度提升了 <span class="hl-bad">50%</span>"</div>
+                <span class="qa-tag" id="qaT1">单 % 易致游戏报错</span>
+              </div>
+              <div class="qa-row" id="qaR2">
+                <div class="qa-code" id="qaC2">"欢迎回来，<span class="hl-bad">[mc]</span>"</div>
+                <span class="qa-tag" id="qaT2">动态人名缺少 !t</span>
+              </div>
+              <div class="qa-row" id="qaR3">
+                <div class="qa-code" id="qaC3">重复定义 <span class="hl-bad">old "Start"</span>（2 个文件冲突）</div>
+                <span class="qa-tag" id="qaT3">重复词条会触发报错</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ==================== PAGE 8: APPENDIX (SAFE EDITOR · GAME UPDATE · EXTRAS) ==================== -->
+      <article class="page" data-page="7" data-name="进阶与维护" data-group="appendix">
+        <div class="page-head">
+          <div class="chapter-kicker">附录 · 按需查阅</div>
+          <h2 class="page-title">安全改词、版本更新与软件升级。</h2>
+          <p class="page-lead">后续润色、游戏出新版或软件升级时按需查看即可。</p>
+        </div>
+
+        <div class="stage">
+          <div class="stage-bar">
+            <div class="segmented" id="appSeg">
+              <button type="button" class="seg-btn active" data-amode="editor">译文安全编辑</button>
+              <button type="button" class="seg-btn" data-amode="update">游戏版本更新</button>
+              <button type="button" class="seg-btn" data-amode="extras">进阶工具与升级</button>
+            </div>
+            <button type="button" class="pill-btn ghost" id="edResetBtn">重置</button>
+            <button type="button" class="pill-btn ghost" id="updReplayBtn" style="display:none;">演示更新</button>
+          </div>
+
+          <!-- Appendix Tab 1: Live Safe Editor -->
+          <div class="app-pane active" id="appEditorPane">
+            <div class="ed-sub-hint">补丁工坊 → 译文编辑：左侧代码缩进已锁死，试试删掉 <code>[player]</code>、删掉 <code>{/i}</code> 或输入英文引号 <code>"</code></div>
+            <div class="ed-table">
+              <div class="ed-row">
+                <div class="ed-src">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  <span>"Wait for me, [player]!"</span>
+                </div>
+                <div class="ed-input-wrap">
+                  <input type="text" class="ed-input" id="edIn1" value="等等我，[player]！" aria-label="示例译文 1" />
+                  <div class="ed-hint ok" id="edHint1">变量 [player] 完整 · 代码缩进已锁死</div>
+                </div>
+              </div>
+
+              <div class="ed-row">
+                <div class="ed-src">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  <span>"{i}Are you sure?{/i}"</span>
+                </div>
+                <div class="ed-input-wrap">
+                  <input type="text" class="ed-input" id="edIn2" value="{i}你确定吗？{/i}" aria-label="示例译文 2" />
+                  <div class="ed-hint ok" id="edHint2">样式标签 {i}...{/i} 配对完整</div>
+                </div>
+              </div>
+
+              <div class="ed-row">
+                <div class="ed-src">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  <span>"She whispered softly."</span>
+                </div>
+                <div class="ed-input-wrap">
+                  <input type="text" class="ed-input" id="edIn3" value="她轻声说道。" aria-label="示例译文 3" />
+                  <div class="ed-hint ok" id="edHint3">可放心输入中文或英文引号，保存自动转义</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ed-foot">
+              <span id="edSaveMsg" style="font-size:12.6px;color:var(--text-3);">支持 .rpy、整目录及表格导入，首次保存自动留存 .bak</span>
+              <button type="button" class="pill-btn" id="edSaveBtn">模拟保存</button>
+            </div>
+          </div>
+
+          <!-- Appendix Tab 2: Effortless In-Place Game Update -->
+          <div class="app-pane" id="appUpdatePane">
+            <div class="extract-grid">
+              <div class="ext-card upd-step" id="updS1">
+                <small>STEP 01 · 放回旧目录</small>
+                <strong>放进旧版 tl/chinese</strong>
+                <p>新版解包后放入旧译文目录；若作者新增了角色，顺手补跑一次「人名提取」。</p>
+              </div>
+              <div class="ext-card upd-step" id="updS2">
+                <small>STEP 02 · 增量提取</small>
+                <strong>官方提取（+ 提取文本）</strong>
+                <p>旧版已翻译词条原样保留，只把新版新增的对白与界面词条追加进去。</p>
+              </div>
+              <div class="ext-card upd-step highlight" id="updS3">
+                <small>STEP 03 · 只翻新增</small>
+                <strong>开启「跳过已翻译」</strong>
+                <p>整目录拖入翻译工作台点「开始翻译」，自动跳过全部旧译文，只翻新增部分。</p>
+              </div>
+            </div>
+
+            <div class="upd-bar-box">
+              <div class="bar-seg-track">
+                <div class="bar-seg-old" id="mergeOldBar"></div>
+                <div class="bar-seg-new" id="mergeNewBar"></div>
+              </div>
+              <div class="upd-bar-meta">
+                <span id="mergeOldTxt">等待扫描旧版译文…</span>
+                <span id="mergeNewTxt" style="color:var(--ok);font-weight:500;"></span>
+              </div>
+              <div class="upd-fallback">若新版大幅改写了旧脚本结构，也可使用「补丁工坊 → 译文回填」跨目录匹配继承。</div>
+            </div>
+          </div>
+
+          <!-- Appendix Tab 3: On-Demand Toolbox Extras & Software Upgrade -->
+          <div class="app-pane" id="appExtrasPane">
+            <div class="extra-grid">
+              <div class="extra-item">
+                <strong>术语提取</strong>
+                <p>自动扫出专有名词与世界观词汇，便于长篇作品统一译名。</p>
+              </div>
+              <div class="extra-item">
+                <strong>固定译名</strong>
+                <p>按规则批量替换指定人名、地名与常用词，支持自动备份。</p>
+              </div>
+              <div class="extra-item">
+                <strong>AI 润色</strong>
+                <p>提供双语对照润色与纯中文精修，进一步打磨文笔语感。</p>
+              </div>
+              <div class="extra-item">
+                <strong>剧情笔记</strong>
+                <p>提炼章节梗概与人物关系，辅助翻校时快速核对语境。</p>
+              </div>
+              <div class="extra-item">
+                <strong>RPA 打包</strong>
+                <p>将整理好的汉化资源重新封装成标准 .rpa 补丁包分发。</p>
+              </div>
+              <div class="extra-item">
+                <strong>新增提取</strong>
+                <p>按版本标记单独抽出增量片段，方便分工协作或交接校对。</p>
+              </div>
+            </div>
+
+            <div class="data-keep-card">
+              <div>
+                <strong>软件升级无痛保数据</strong>
+                <p>所有 API Key、词表、个人配置与断点记录均独立保存在同级 <code>data/</code> 目录中，升级时保留该目录仅替换程序本体即可。</p>
+              </div>
+              <span class="soft-tag">data/ 独立存储</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </main>
+
+    <!-- Minimal Apple Gallery Pager (Pure Arrows + Centered Dots) -->
+    <nav class="pager" aria-label="翻页控制">
+      <button type="button" class="arrow-btn" id="prevBtn" aria-label="上一页" title="上一页 (←)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <div class="dots" id="pagerDots" aria-label="页面进度"></div>
+      <button type="button" class="arrow-btn" id="nextBtn" aria-label="下一页" title="下一页 (→)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </nav>
+
+    <!-- Quiet Signature Outside Cards -->
+    <footer class="quiet-footer">
+      Ren'Py Translator WebUI v1.0 · 作者：<a href="https://luoqian29.github.io/" target="_blank" rel="noopener noreferrer">一落归谦</a>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* =====================================================================
+         1. Book Navigation, Grouped TOC Popover, Keyboard & View Mode
+         ===================================================================== */
+      const pages = Array.from(document.querySelectorAll('.page'));
+      const total = pages.length;
+      let curPage = 0;
+      let allMode = false;
+
+      const tocBtn = document.getElementById('tocBtn');
+      const tocLabel = document.getElementById('tocLabel');
+      const tocPopover = document.getElementById('tocPopover');
+      const tocItems = document.getElementById('tocItems');
+      const pagerDots = document.getElementById('pagerDots');
+      const prevBtn = document.getElementById('prevBtn');
+      const nextBtn = document.getElementById('nextBtn');
+      const viewModeBtn = document.getElementById('viewModeBtn');
+      const viewModeState = document.getElementById('viewModeState');
+
+      function pad2(n) { return String(n + 1).padStart(2, '0'); }
+
+      function renderTocAndDots() {
+        let html = '';
+        let appendixStarted = false;
+        pages.forEach((p, i) => {
+          const isAppendix = p.getAttribute('data-group') === 'appendix';
+          if (isAppendix && !appendixStarted) {
+            appendixStarted = true;
+            html += '<div class="toc-sep"></div><div class="toc-group-label">按需查阅</div>';
+          }
+          const badge = isAppendix ? '附录' : pad2(i);
+          html += `
+            <button type="button" class="toc-item ${i === curPage ? 'active' : ''}" data-go="${i}">
+              <span class="toc-num">${badge}</span>
+              <span>${p.getAttribute('data-name')}</span>
+            </button>
+          `;
+        });
+        tocItems.innerHTML = html;
+
+        pagerDots.innerHTML = pages.map((p, i) => `
+          <button type="button" class="dot ${i === curPage ? 'active' : ''}" data-go="${i}" aria-label="跳至第 ${i + 1} 页：${p.getAttribute('data-name')}" title="${pad2(i)} · ${p.getAttribute('data-name')}"></button>
+        `).join('');
+      }
+
+      function closeToc() {
+        tocPopover.classList.remove('open');
+        tocBtn.classList.remove('open');
+        tocBtn.setAttribute('aria-expanded', 'false');
+      }
+
+      function goTo(idx) {
+        const nextIdx = Math.max(0, Math.min(total - 1, idx));
+        curPage = nextIdx;
+        pages.forEach((p, i) => p.classList.toggle('active', i === curPage));
+
+        const name = pages[curPage].getAttribute('data-name');
+        tocLabel.textContent = `${pad2(curPage)} / ${pad2(total - 1)} · ${name}`;
+        prevBtn.disabled = curPage === 0;
+        nextBtn.disabled = curPage === total - 1;
+
+        renderTocAndDots();
+        closeToc();
+
+        if (allMode) {
+          pages[curPage].scrollIntoView({ behavior: 'smooth', block: 'start' });
+        } else {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        if (curPage === 2) playUnpackDemo();
+        if (curPage === 7 && activeAppendixTab === 'update') playUpdateDemo();
+      }
+
+      tocBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = tocPopover.classList.toggle('open');
+        tocBtn.classList.toggle('open', isOpen);
+        tocBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+      document.addEventListener('click', (e) => {
+        if (!tocPopover.contains(e.target) && e.target !== tocBtn) closeToc();
+      });
+      tocItems.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-go]');
+        if (btn) goTo(Number(btn.getAttribute('data-go')));
+      });
+      pagerDots.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-go]');
+        if (btn) goTo(Number(btn.getAttribute('data-go')));
+      });
+
+      document.getElementById('homeBtn').addEventListener('click', () => goTo(0));
+      prevBtn.addEventListener('click', () => { if (curPage > 0) goTo(curPage - 1); });
+      nextBtn.addEventListener('click', () => { if (curPage < total - 1) goTo(curPage + 1); });
+
+      viewModeBtn.addEventListener('click', () => {
+        allMode = !allMode;
+        document.body.classList.toggle('all-mode', allMode);
+        viewModeState.textContent = allMode ? '全览' : '翻页';
+        if (allMode) { playUnpackDemo(); playUpdateDemo(); }
+        closeToc();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (allMode) return;
+        const tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+        if (e.key === 'ArrowRight' && curPage < total - 1) goTo(curPage + 1);
+        if (e.key === 'ArrowLeft' && curPage > 0) goTo(curPage - 1);
+      });
+
+      /* =====================================================================
+         2. Theme Toggle
+         ===================================================================== */
+      const rootEl = document.documentElement;
+      const themeSvg = document.getElementById('themeSvg');
+      const MOON_SVG = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+      const SUN_SVG = '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>';
+
+      function setTheme(mode) {
+        if (mode === 'dark') {
+          rootEl.setAttribute('data-theme', 'dark');
+          themeSvg.innerHTML = SUN_SVG;
+        } else {
+          rootEl.removeAttribute('data-theme');
+          themeSvg.innerHTML = MOON_SVG;
+        }
+      }
+      if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        setTheme('dark');
+      }
+      document.getElementById('themeBtn').addEventListener('click', () => {
+        setTheme(rootEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+      });
+
+      /* =====================================================================
+         3. Page 1 Cover 6-Step Flow Stations
+         ===================================================================== */
+      const coverPreview = document.getElementById('coverPreview');
+      const stationNodes = Array.from(document.querySelectorAll('.station-node'));
+      stationNodes.forEach(node => {
+        node.addEventListener('mouseenter', () => {
+          stationNodes.forEach(n => n.classList.remove('active'));
+          node.classList.add('active');
+          coverPreview.textContent = node.getAttribute('data-tip');
+        });
+        node.addEventListener('click', () => {
+          goTo(Number(node.getAttribute('data-jump')));
+        });
+      });
+
+      /* =====================================================================
+         4. Page 2 Interactive SiliconFlow API Key Setup Demo
+         ===================================================================== */
+      const apiKeyInput = document.getElementById('apiKeyInput');
+      const apiTestBtn = document.getElementById('apiTestBtn');
+      const apiTestLabel = document.getElementById('apiTestLabel');
+      const apiStatusMsg = document.getElementById('apiStatusMsg');
+      let apiTestTimer = null;
+
+      function resetApiState() {
+        apiTestBtn.classList.remove('ok', 'err');
+        apiKeyInput.classList.remove('ok', 'err');
+        apiStatusMsg.classList.remove('ok', 'err');
+        apiTestLabel.textContent = '测试连接';
+      }
+
+      function runApiTest() {
+        if (apiTestTimer) clearTimeout(apiTestTimer);
+        resetApiState();
+        const val = apiKeyInput.value.trim();
+        if (!val) {
+          apiKeyInput.classList.add('err');
+          apiTestBtn.classList.add('err');
+          apiStatusMsg.classList.add('err');
+          apiTestLabel.textContent = '未填密钥';
+          apiStatusMsg.textContent = '请先粘贴密钥，或点右上角「一键试填」';
+          return;
+        }
+        apiTestLabel.textContent = '测试中…';
+        apiStatusMsg.textContent = '正在测试连接…';
+        apiTestTimer = setTimeout(() => {
+          if (val.length < 6) {
+            apiKeyInput.classList.add('err');
+            apiTestBtn.classList.add('err');
+            apiStatusMsg.classList.add('err');
+            apiTestLabel.textContent = '格式异常';
+            apiStatusMsg.textContent = '密钥长度不足，请粘贴完整的 sk- 密钥';
+            return;
+          }
+          apiKeyInput.classList.add('ok');
+          apiTestBtn.classList.add('ok');
+          apiStatusMsg.classList.add('ok');
+          apiTestLabel.textContent = '连接成功';
+          apiStatusMsg.textContent = '连接成功，已自动保存';
+        }, 320);
+      }
+
+      apiKeyInput.addEventListener('input', () => {
+        resetApiState();
+        apiStatusMsg.textContent = '';
+      });
+      apiTestBtn.addEventListener('click', runApiTest);
+      document.getElementById('apiDemoBtn').addEventListener('click', () => {
+        apiKeyInput.value = 'sk-siliconflow-demo-16rmb-ready';
+        runApiTest();
+      });
+
+      /* =====================================================================
+         5. Page 3 Unpack Demo
+         ===================================================================== */
+      const unpackTimers = [];
+      function playUnpackDemo() {
+        unpackTimers.forEach(clearTimeout);
+        unpackTimers.length = 0;
+
+        const box = document.getElementById('unpackDropBox');
+        const status = document.getElementById('unpackStatus');
+        const rows = ['uRow1', 'uRow2', 'uRow3'].map(id => document.getElementById(id));
+
+        box.classList.remove('lit');
+        rows.forEach(r => r.classList.remove('show'));
+        status.textContent = '拖入游戏 EXE，开始检测版本…';
+
+        unpackTimers.push(setTimeout(() => {
+          box.classList.add('lit');
+          status.textContent = '检测到 Ren\'Py v8，正在解包 .rpa…';
+          rows[0].classList.add('show');
+        }, 260));
+        unpackTimers.push(setTimeout(() => {
+          status.textContent = '正在反编译 .rpyc 为可读脚本…';
+          rows[1].classList.add('show');
+        }, 760));
+        unpackTimers.push(setTimeout(() => {
+          rows[2].classList.add('show');
+          box.classList.remove('lit');
+          status.textContent = '解包完成，可以进入下一步「人名提取」';
+        }, 1260));
+      }
+      document.getElementById('unpackReplayBtn').addEventListener('click', playUnpackDemo);
+
+      /* =====================================================================
+         6. Page 4 Names Copy -> AI -> Paste Demo
+         ===================================================================== */
+      let nameAutoTimer = null;
+      function setNameStep(step) {
+        document.querySelectorAll('#nameStepSeg .seg-btn').forEach(b => {
+          b.classList.toggle('active', Number(b.getAttribute('data-nstep')) === step);
+        });
+        const nt1 = document.getElementById('nt1');
+        const nt2 = document.getElementById('nt2');
+        const nt3 = document.getElementById('nt3');
+        const bubble = document.getElementById('nameAiBubble');
+        const title = document.getElementById('nameAiTitle');
+        const hint = document.getElementById('nameAiHint');
+        const msg = document.getElementById('nameAiMsg');
+        const pills = document.getElementById('nameOutPills');
+
+        if (step === 0) {
+          [nt1, nt2, nt3].forEach(el => { el.textContent = '待填写…'; el.classList.remove('filled'); });
+          bubble.classList.remove('active');
+          title.textContent = '第 1 步 · 扫描角色名';
+          hint.textContent = '多 tl 目录可切换';
+          msg.textContent = '拖入游戏目录并点「提取人名」。\n\n点「复制原文」（或直接点「AI 预翻」），把名字整齐装进剪贴板。';
+          pills.classList.remove('ready');
+        } else if (step === 1) {
+          [nt1, nt2, nt3].forEach(el => { el.textContent = '等待 AI 译名…'; el.classList.remove('filled'); });
+          bubble.classList.add('active');
+          title.textContent = '第 2 步 · 交给任意 AI';
+          hint.textContent = '网页版 / API 均可';
+          msg.textContent = '粘贴发给任意 AI 翻成自然中文\n\nAI 返回：\nAlice = 爱丽丝\nTyler = 泰勒\nDr. Mercer = 默瑟医生';
+          pills.classList.remove('ready');
+        } else {
+          nt1.textContent = '爱丽丝'; nt1.classList.add('filled');
+          nt2.textContent = '泰勒'; nt2.classList.add('filled');
+          nt3.textContent = '默瑟医生'; nt3.classList.add('filled');
+          bubble.classList.remove('active');
+          title.textContent = '第 3 步 · 贴回并生成补丁';
+          hint.textContent = '准备就绪';
+          msg.textContent = '点「粘贴译文」自动回填进表格。\n\n再点「生成补丁」写入 name.rpy，点「导出表格」留出 译名.xlsx。';
+          pills.classList.add('ready');
+        }
+      }
+      document.getElementById('nameStepSeg').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-nstep]');
+        if (!btn) return;
+        if (nameAutoTimer) { clearInterval(nameAutoTimer); nameAutoTimer = null; }
+        setNameStep(Number(btn.getAttribute('data-nstep')));
+      });
+      document.getElementById('nameAutoBtn').addEventListener('click', () => {
+        if (nameAutoTimer) clearInterval(nameAutoTimer);
+        let s = 0;
+        setNameStep(0);
+        nameAutoTimer = setInterval(() => {
+          s += 1;
+          setNameStep(s);
+          if (s >= 2) { clearInterval(nameAutoTimer); nameAutoTimer = null; }
+        }, 1200);
+      });
+      setNameStep(0);
+
+      /* =====================================================================
+         7. Page 5 Fonts & Bilingual Preview (Includes Lite Mode)
+         ===================================================================== */
+      let vnMode = 'native';
+      let vnFont = 'kai';
+
+      function renderVn() {
+        const cn = document.getElementById('vnCn');
+        const en = document.getElementById('vnEn');
+        const sp = document.getElementById('vnSpeaker');
+        const pill = document.getElementById('vnOverlayPill');
+        const fontLabel = vnFont === 'kai' ? '正楷' : '正圆';
+
+        cn.className = 'vn-cn ' + (vnMode === 'before' ? 'garbled' : (vnFont === 'kai' ? 'style-kai' : 'style-round'));
+        if (vnMode === 'before') {
+          sp.textContent = '□□□';
+          cn.textContent = '□□□□□□□□□□□□□□，□□□□□□□□□□□。';
+          en.style.display = 'none';
+          pill.style.opacity = '0.35';
+          pill.textContent = '未注入中文字体模板';
+        } else if (vnMode === 'native') {
+          sp.textContent = '爱丽丝';
+          cn.textContent = '提前把字体和双语打进去，等会译完打开游戏就是中文。';
+          en.style.display = 'block';
+          en.className = 'vn-en native-serif';
+          pill.style.opacity = '1';
+          pill.textContent = `完整版浮层：简体中文 · ${fontLabel} · 双语（原版字体）`;
+        } else if (vnMode === 'unified') {
+          sp.textContent = '爱丽丝';
+          cn.textContent = '提前把字体和双语打进去，等会译完打开游戏就是中文。';
+          en.style.display = 'block';
+          en.className = 'vn-en';
+          pill.style.opacity = '1';
+          pill.textContent = `完整版浮层：简体中文 · ${fontLabel} · 双语（统一字体）`;
+        } else if (vnMode === 'cn') {
+          sp.textContent = '爱丽丝';
+          cn.textContent = '提前把字体和双语打进去，等会译完打开游戏就是中文。';
+          en.style.display = 'none';
+          pill.style.opacity = '1';
+          pill.textContent = `完整版浮层：简体中文 · ${fontLabel} · 纯中文`;
+        } else {
+          sp.textContent = '爱丽丝';
+          cn.textContent = '极简版只写入单套中文字体，不改动游戏原有设置界面。';
+          en.style.display = 'none';
+          pill.style.opacity = '0.82';
+          pill.textContent = `极简版：单套 ${fontLabel} · 零界面改动`;
+        }
+      }
+      document.getElementById('vnModeSeg').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-vmode]');
+        if (!btn) return;
+        vnMode = btn.getAttribute('data-vmode');
+        document.querySelectorAll('#vnModeSeg .seg-btn').forEach(b => b.classList.toggle('active', b === btn));
+        renderVn();
+      });
+      document.getElementById('vnFontSeg').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-vfont]');
+        if (!btn) return;
+        vnFont = btn.getAttribute('data-vfont');
+        document.querySelectorAll('#vnFontSeg .seg-btn').forEach(b => b.classList.toggle('active', b === btn));
+        renderVn();
+      });
+      renderVn();
+
+      /* =====================================================================
+         8. Page 6 Extract + Multi-Key + Checkpoint Resume
+         ===================================================================== */
+      const engExtractPane = document.getElementById('engExtractPane');
+      const engSvgPanel = document.getElementById('engSvgPanel');
+      const engResumePanel = document.getElementById('engResumePanel');
+      const engTip = document.getElementById('engTip');
+
+      document.getElementById('engSeg').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-epanel]');
+        if (!btn) return;
+        const mode = btn.getAttribute('data-epanel');
+        document.querySelectorAll('#engSeg .seg-btn').forEach(b => b.classList.toggle('active', b === btn));
+
+        [engExtractPane, engSvgPanel, engResumePanel].forEach(p => p.classList.remove('active'));
+        if (mode === 'extract') {
+          engExtractPane.classList.add('active');
+          engTip.textContent = '已有人名与系统菜单自动跳过';
+          return;
+        }
+        if (mode === 'resume') {
+          engResumePanel.classList.add('active');
+          engTip.textContent = '点击按钮模拟意外关闭与续翻';
+          return;
+        }
+        engSvgPanel.classList.add('active');
+
+        const ep1 = document.getElementById('ep1'), ep2 = document.getElementById('ep2'), ep3 = document.getElementById('ep3');
+        const ed1 = document.getElementById('ed1'), ed2 = document.getElementById('ed2'), ed3 = document.getElementById('ed3');
+        const es1 = document.getElementById('es1'), es2 = document.getElementById('es2'), es3 = document.getElementById('es3');
+
+        if (mode === 'rr') {
+          engTip.textContent = '多模型多账号同时分流，请求配额叠加';
+          [ep1, ep2, ep3].forEach(p => { p.setAttribute('stroke', 'var(--accent)'); p.setAttribute('opacity', '1'); });
+          [ed1, ed2, ed3].forEach(d => d.setAttribute('fill', 'var(--ok)'));
+          es1.textContent = '正常并发处理中';
+          es2.textContent = '同步轮询分担请求';
+          es3.textContent = '同步轮询分担请求';
+        } else {
+          engTip.textContent = '主力触发 429 限速，自动切至备用通道';
+          ep1.setAttribute('stroke', 'var(--warn)'); ep1.setAttribute('opacity', '0.3');
+          ep2.setAttribute('stroke', 'var(--ok)'); ep2.setAttribute('opacity', '1');
+          ep3.setAttribute('stroke', 'var(--border-strong)'); ep3.setAttribute('opacity', '0.3');
+          ed1.setAttribute('fill', 'var(--warn)'); es1.textContent = '触发 429 限速，自动冷却退避中';
+          ed2.setAttribute('fill', 'var(--ok)'); es2.textContent = '已自动接管全部请求，零丢句';
+          ed3.setAttribute('fill', 'var(--text-3)'); es3.textContent = '第三顺位待命中';
+        }
+      });
+
+      let ckptPct = 62;
+      let ckptPaused = false;
+      const ckptPctEl = document.getElementById('ckptPct');
+      const ckptFillEl = document.getElementById('ckptFill');
+      const ckptStateEl = document.getElementById('ckptState');
+      const ckptToggleBtn = document.getElementById('ckptToggleBtn');
+
+      function renderCkpt() {
+        ckptPctEl.textContent = ckptPct + '%';
+        ckptFillEl.style.width = ckptPct + '%';
+        ckptFillEl.classList.toggle('paused', ckptPaused);
+        ckptStateEl.textContent = ckptPaused
+          ? `已在 ${ckptPct}% 保存本地检查点 · 下次打开从这里继续`
+          : '正在逐批写入译文 · 本地 SQLite 检查点持续保存';
+        ckptToggleBtn.textContent = ckptPaused ? '重新打开并续翻' : '模拟意外关闭';
+      }
+      setInterval(() => {
+        if (ckptPaused) return;
+        ckptPct += 2;
+        if (ckptPct > 98) ckptPct = 40;
+        renderCkpt();
+      }, 1200);
+      ckptToggleBtn.addEventListener('click', () => { ckptPaused = !ckptPaused; renderCkpt(); });
+      renderCkpt();
+
+      /* =====================================================================
+         9. Page 7 Rescue (Free Re-drop / Error Extract) & QA Auto-Clean
+         ===================================================================== */
+      let qaCleaned = false;
+      const qaRunBtn = document.getElementById('qaRunBtn');
+
+      function renderQaClean() {
+        const r1 = document.getElementById('qaR1'), r2 = document.getElementById('qaR2'), r3 = document.getElementById('qaR3');
+        const c1 = document.getElementById('qaC1'), c2 = document.getElementById('qaC2'), c3 = document.getElementById('qaC3');
+        const t1 = document.getElementById('qaT1'), t2 = document.getElementById('qaT2'), t3 = document.getElementById('qaT3');
+        [r1, r2, r3].forEach(r => r.classList.toggle('fixed', qaCleaned));
+        if (!qaCleaned) {
+          c1.innerHTML = '"好感度提升了 <span class="hl-bad">50%</span>"'; t1.textContent = '单 % 易致游戏报错';
+          c2.innerHTML = '"欢迎回来，<span class="hl-bad">[mc]</span>"'; t2.textContent = '动态人名缺少 !t';
+          c3.innerHTML = '重复定义 <span class="hl-bad">old "Start"</span>（2 个文件冲突）'; t3.textContent = '重复词条会触发报错';
+          qaRunBtn.textContent = '运行一键清理';
+        } else {
+          c1.innerHTML = '"好感度提升了 <span class="hl-good">50%%</span>"'; t1.textContent = '已自动转义防崩';
+          c2.innerHTML = '"欢迎回来，<span class="hl-good">[mc!t]</span>"'; t2.textContent = '已自动补齐 !t';
+          c3.innerHTML = '已移除重复项，<span class="hl-good">保留基准文件定义</span>'; t3.textContent = '冲突已消除';
+          qaRunBtn.textContent = '还原对比';
+        }
+      }
+      qaRunBtn.addEventListener('click', () => { qaCleaned = !qaCleaned; renderQaClean(); });
+
+      const ERR_PREVIEWS = [
+        '在「报错提取」右侧点「从运行日志导入」（或拖入游戏报错的 errors.txt）：\n  已定位 3 条翻译失败或格式异常记录',
+        '软件秒抽出对应片段，导出带修复注释的 AI_Fix_Tasks.rpy：\n  # [错因] 译文缺少闭合标签 {/i}\n  translate chinese start_a1b2:\n      # "She whispered {i}quietly{/i}."\n      "她{i}轻声低语道。"',
+        '发给任意高质量 AI 修复，拿到干净结果：\n  translate chinese start_a1b2:\n      # "She whispered {i}quietly{/i}."\n      "她{i}轻声低语道。{/i}"',
+        '放进「译文回填」一键写回原游戏目录（自动备份 .bak）：\n  精确写回 3 / 3 条 · 直接打开游戏就是完整中文。'
+      ];
+      function setErrStep(idx) {
+        document.querySelectorAll('#errSteps .err-step-card').forEach(c => {
+          c.classList.toggle('active', Number(c.getAttribute('data-estep')) === idx);
+        });
+        document.getElementById('errPreview').textContent = ERR_PREVIEWS[idx];
+      }
+      document.getElementById('errSteps').addEventListener('click', (e) => {
+        const card = e.target.closest('[data-estep]');
+        if (card) setErrStep(Number(card.getAttribute('data-estep')));
+      });
+      setErrStep(0);
+
+      document.getElementById('qaModeSeg').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-qmode]');
+        if (!btn) return;
+        const m = btn.getAttribute('data-qmode');
+        document.querySelectorAll('#qaModeSeg .seg-btn').forEach(b => b.classList.toggle('active', b === btn));
+        document.getElementById('qaRerunPane').classList.toggle('active', m === 'rerun');
+        document.getElementById('qaErrorPane').classList.toggle('active', m === 'error');
+        document.getElementById('qaCleanPane').classList.toggle('active', m === 'clean');
+        qaRunBtn.style.display = m === 'clean' ? 'inline-flex' : 'none';
+      });
+
+      /* =====================================================================
+         10. Page 8 Appendix (Safe Editor · In-Place Update · Extras/Upgrade)
+         ===================================================================== */
+      let activeAppendixTab = 'editor';
+      const edResetBtn = document.getElementById('edResetBtn');
+      const updReplayBtn = document.getElementById('updReplayBtn');
+
+      document.getElementById('appSeg').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-amode]');
+        if (!btn) return;
+        const mode = btn.getAttribute('data-amode');
+        activeAppendixTab = mode;
+        document.querySelectorAll('#appSeg .seg-btn').forEach(b => b.classList.toggle('active', b === btn));
+        document.getElementById('appEditorPane').classList.toggle('active', mode === 'editor');
+        document.getElementById('appUpdatePane').classList.toggle('active', mode === 'update');
+        document.getElementById('appExtrasPane').classList.toggle('active', mode === 'extras');
+
+        edResetBtn.style.display = mode === 'editor' ? 'inline-flex' : 'none';
+        updReplayBtn.style.display = mode === 'update' ? 'inline-flex' : 'none';
+
+        if (mode === 'update') playUpdateDemo();
+      });
+
+      /* Live Safe Editor */
+      const edIn1 = document.getElementById('edIn1');
+      const edIn2 = document.getElementById('edIn2');
+      const edIn3 = document.getElementById('edIn3');
+      const edSaveMsg = document.getElementById('edSaveMsg');
+
+      function validateEditor() {
+        const v1 = edIn1.value;
+        const h1 = document.getElementById('edHint1');
+        if (!v1.includes('[player]')) {
+          edIn1.classList.add('has-warn'); h1.className = 'ed-hint err';
+          h1.textContent = '提醒：检测到缺少原句变量 [player]';
+        } else if (v1.includes('"')) {
+          edIn1.classList.remove('has-warn'); h1.className = 'ed-hint info';
+          h1.textContent = '已检测到英文引号，保存时会自动转义防报错';
+        } else {
+          edIn1.classList.remove('has-warn'); h1.className = 'ed-hint ok';
+          h1.textContent = '变量 [player] 完整 · 代码缩进已锁死';
+        }
+
+        const v2 = edIn2.value;
+        const h2 = document.getElementById('edHint2');
+        if (!v2.includes('{i}') || !v2.includes('{/i}')) {
+          edIn2.classList.add('has-warn'); h2.className = 'ed-hint err';
+          h2.textContent = '提醒：样式标签 {i}...{/i} 未成对闭合';
+        } else if (v2.includes('"')) {
+          edIn2.classList.remove('has-warn'); h2.className = 'ed-hint info';
+          h2.textContent = '保存时将自动转义英文引号';
+        } else {
+          edIn2.classList.remove('has-warn'); h2.className = 'ed-hint ok';
+          h2.textContent = '样式标签 {i}...{/i} 配对完整';
+        }
+
+        const v3 = edIn3.value;
+        const h3 = document.getElementById('edHint3');
+        if (!v3.trim()) {
+          edIn3.classList.add('has-warn'); h3.className = 'ed-hint err';
+          h3.textContent = '当前译文为空（可筛选「空值」快速定位）';
+        } else if (v3.includes('"')) {
+          edIn3.classList.remove('has-warn'); h3.className = 'ed-hint info';
+          h3.textContent = '检测到英文 " 引号，保存时会自动写成 \\" 防语法错';
+        } else {
+          edIn3.classList.remove('has-warn'); h3.className = 'ed-hint ok';
+          h3.textContent = '可放心输入中文或英文引号，保存自动转义';
+        }
+      }
+
+      [edIn1, edIn2, edIn3].forEach(el => el.addEventListener('input', validateEditor));
+      edResetBtn.addEventListener('click', () => {
+        edIn1.value = '等等我，[player]！';
+        edIn2.value = '{i}你确定吗？{/i}';
+        edIn3.value = '她轻声说道。';
+        validateEditor();
+        edSaveMsg.textContent = '示例已重置';
+        edSaveMsg.style.color = 'var(--text-3)';
+      });
+      document.getElementById('edSaveBtn').addEventListener('click', () => {
+        edSaveMsg.textContent = '已安全保存 · 英文引号已自动转义，原文件已留存 .bak 备份';
+        edSaveMsg.style.color = 'var(--ok)';
+      });
+
+      /* In-Place Game Update Animation */
+      const updTimers = [];
+      function playUpdateDemo() {
+        updTimers.forEach(clearTimeout);
+        updTimers.length = 0;
+
+        const steps = ['updS1', 'updS2', 'updS3'].map(id => document.getElementById(id));
+        const oldBar = document.getElementById('mergeOldBar');
+        const newBar = document.getElementById('mergeNewBar');
+        const oldTxt = document.getElementById('mergeOldTxt');
+        const newTxt = document.getElementById('mergeNewTxt');
+
+        steps.forEach(s => s.classList.remove('show'));
+        oldBar.style.width = '0%';
+        newBar.style.width = '0%';
+        oldTxt.textContent = '正在读取旧版 tl/chinese…';
+        newTxt.textContent = '';
+
+        updTimers.push(setTimeout(() => { steps[0].classList.add('show'); }, 120));
+        updTimers.push(setTimeout(() => { steps[1].classList.add('show'); }, 420));
+        updTimers.push(setTimeout(() => {
+          steps[2].classList.add('show');
+          oldBar.style.width = '88%';
+          oldTxt.textContent = '已翻译旧句全部跳过（不重翻）';
+        }, 720));
+        updTimers.push(setTimeout(() => {
+          newBar.style.width = '12%';
+          newTxt.textContent = '仅新版新增台词送翻';
+        }, 1150));
+      }
+      updReplayBtn.addEventListener('click', playUpdateDemo);
+
+      /* Initialize */
+      goTo(0);
+    })();
+  </script>
+</body>
+</html>
