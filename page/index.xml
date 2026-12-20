@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Pages on 一落归谦</title><link>https://luoqian29.github.io/page/</link><description>Recent content in Pages on 一落归谦</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>一落归谦</copyright><lastBuildDate>Sun, 27 Sep 2026 17:19:04 +0800</lastBuildDate><atom:link href="https://luoqian29.github.io/page/index.xml" rel="self" type="application/rss+xml"/><item><title>归档</title><link>https://luoqian29.github.io/archives/</link><pubDate>Tue, 28 May 2019 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/archives/</guid><description/></item><item><title>焚诀</title><link>https://luoqian29.github.io/link/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://luoqian29.github.io/link/</guid><description>&lt;style&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Pages on 一落归谦</title><link>https://luoqian29.github.io/page/</link><description>Recent content in Pages on 一落归谦</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>一落归谦</copyright><lastBuildDate>Mon, 21 Dec 2026 03:38:05 +0800</lastBuildDate><atom:link href="https://luoqian29.github.io/page/index.xml" rel="self" type="application/rss+xml"/><item><title>归档</title><link>https://luoqian29.github.io/archives/</link><pubDate>Tue, 28 May 2019 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/archives/</guid><description/></item><item><title>焚诀</title><link>https://luoqian29.github.io/link/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://luoqian29.github.io/link/</guid><description>&lt;style&gt;
 /* 1. 焚诀顶部白色主卡片收拢紧凑，距离下方链接方块更加协调 */
 .main-article {
 margin-bottom: 24px !important;
@@ -99,7 +99,6 @@ font-size: clamp(2.8rem, 9vw, 3.6rem); /* 移动端标题大小 */
 display: none !important;
 }
 &lt;/style&gt;
-&lt;div class="reading-layout native-details"&gt;
 &lt;h1 id="站长名片与建站初衷"&gt;站长名片与建站初衷
 &lt;/h1&gt;&lt;p&gt;我是落谦，一名独立视觉小说汉化制作者与现代 AI 工具探索者。&lt;br&gt;
 建立这个博客的初衷非常简单：专注于欧美与独立视觉小说的高质量 AI 汉化、精修补丁与功能模组制作，帮助看不懂英文的水友无障碍爽玩心仪的作品。&lt;br&gt;
