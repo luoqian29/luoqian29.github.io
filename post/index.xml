@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on 一落归谦</title><link>https://luoqian29.github.io/post/</link><description>Recent content in Posts on 一落归谦</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>一落归谦</copyright><lastBuildDate>Fri, 01 Jan 2027 04:38:52 +0800</lastBuildDate><atom:link href="https://luoqian29.github.io/post/index.xml" rel="self" type="application/rss+xml"/><item><title>博文更新计划与路线图</title><link>https://luoqian29.github.io/p/update/</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/update/</guid><description>&lt;img src="https://pbs.twimg.com/media/HPYeU18aYAAQf7U?format=jpg&amp;name=4096x4096" alt="Featured image of post 博文更新计划与路线图" /&gt;&lt;h1 id="博文更新计划与路线图"&gt;博文更新计划与路线图
-&lt;/h1&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HPYeU19awAAI_G2?format=jpg&amp;amp;name=large"
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on 一落归谦</title><link>https://luoqian29.github.io/post/</link><description>Recent content in Posts on 一落归谦</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>一落归谦</copyright><lastBuildDate>Fri, 01 Jan 2027 06:32:42 +0800</lastBuildDate><atom:link href="https://luoqian29.github.io/post/index.xml" rel="self" type="application/rss+xml"/><item><title>博文更新计划与路线图</title><link>https://luoqian29.github.io/p/update/</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/update/</guid><description>&lt;img src="https://i.ibb.co/ccL6mkZZ/Update-cover-banner.png" alt="Featured image of post 博文更新计划与路线图" /&gt;&lt;h1 id="博文更新计划与路线图"&gt;博文更新计划与路线图
+&lt;/h1&gt;&lt;p&gt;&lt;img src="https://i.ibb.co/kgxKrYBQ/Update-cover-16x9.png"
 loading="lazy"
 alt="封面图"
 &gt;&lt;/p&gt;
@@ -7,49 +7,37 @@ alt="封面图"
 &lt;h2 id="博客路线图-roadmap"&gt;博客路线图 [Roadmap]
 &lt;/h2&gt;&lt;div class="mac-timeline"&gt;
 &lt;div class="mac-timeline-item"&gt;
-&lt;div class="mac-timeline-date"&gt;近期规划&lt;/div&gt;
+&lt;div class="mac-timeline-date"&gt;2027&lt;/div&gt;
 &lt;div class="mac-timeline-node"&gt;&lt;/div&gt;
 &lt;div class="mac-timeline-content"&gt;
-&lt;h3 class="mac-timeline-title"&gt;旧作升级与 V3.1 替换&lt;/h3&gt;
-&lt;div class="mac-timeline-desc"&gt;闲话少叙，简单讲一下最近以及接下来的更新规划。目前手头的 AI 汉化与更新都在稳步推进。&lt;br&gt;
-同时，后续会把早期部分作品的旧模型补丁逐步替换为 V3.1 版本，大幅减少初翻幻觉与生硬语病，把整体阅读体验拉升一个档次。&lt;/div&gt;
+&lt;h3 class="mac-timeline-title"&gt;佛系更新&lt;/h3&gt;
+&lt;div class="mac-timeline-desc"&gt;今年精力有限，不再高强度赶更新了。遇到有大版本或者刚好有空，再抽空跟进。&lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="mac-timeline-item"&gt;
-&lt;div class="mac-timeline-date"&gt;制作原则&lt;/div&gt;
+&lt;div class="mac-timeline-date"&gt;补丁提醒&lt;/div&gt;
 &lt;div class="mac-timeline-node"&gt;&lt;/div&gt;
 &lt;div class="mac-timeline-content"&gt;
-&lt;h3 class="mac-timeline-title"&gt;遗漏补丁提醒&lt;/h3&gt;
-&lt;div class="mac-timeline-desc"&gt;之前答应一些水友制作的补丁，因为时间隔得久，我自己也难免遗漏。如果你的游戏还没做，或者有想推荐的作品，欢迎在博文下方评论区留言提醒我。&lt;br&gt;
-我的制作节奏通常不是死板排队的，而是想到哪个做哪个，或者哪个游戏最近发布了大版本就优先跟进。所以如果没人提醒，刚好我又忘了，可能真的就错过了。&lt;/div&gt;
+&lt;h3 class="mac-timeline-title"&gt;之前答应但漏掉的&lt;/h3&gt;
+&lt;div class="mac-timeline-desc"&gt;以前答应过但一直没做的补丁，隔太久难免忘了。可以在评论区提醒我，不过现在是佛系状态，看到后看精力随缘补。&lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="mac-timeline-item"&gt;
-&lt;div class="mac-timeline-date"&gt;运营机制&lt;/div&gt;
+&lt;div class="mac-timeline-date"&gt;订阅调整&lt;/div&gt;
 &lt;div class="mac-timeline-node"&gt;&lt;/div&gt;
 &lt;div class="mac-timeline-content"&gt;
-&lt;h3 class="mac-timeline-title"&gt;跟大家好心窝子聊聊订阅&lt;/h3&gt;
-&lt;div class="mac-timeline-desc"&gt;纯靠用爱发电、天天高强度硬肝，精力和 Token 成本确实有点吃不消，所以在这里跟大伙交个实底。&lt;br&gt;
-这里绝不搞恶心人的网盘分卷套路，始终保持原汁原味的纯净直连。&lt;br&gt;
-新发布的 AI 意译补丁实行 7 天尝鲜制，赞助老哥优先体验，7 天后全量公开发布，预算有限的学生党老哥完全不用有负担，多等几天一样能玩到。&lt;br&gt;
-至于耗费大量算力精修、算法修图的 AI 简润补丁，则留在爱发电进阶专享，帮我平摊一点日常 Token 成本。&lt;br&gt;
-一切随缘，能覆盖日常开销形成良性循环，我就能保持高产输出；若支持有限，就随缘佛系更新。感谢大家一路以来的包容与陪伴！&lt;/div&gt;
+&lt;h3 class="mac-timeline-title"&gt;两档试跑 2 个月&lt;/h3&gt;
+&lt;div class="mac-timeline-desc"&gt;自 2027 年 1 月 1 日起先试跑两个月看情况，此前已公开的旧补丁暂不动，随更新过渡。&lt;br&gt;
+&lt;strong&gt;¥5 / 月&lt;/strong&gt;：新发或更新的 AI 意译补丁与 Mod&lt;br&gt;
+&lt;strong&gt;¥10 / 月&lt;/strong&gt;：AI 简润补丁（含 ¥5 档）&lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="mac-timeline-item"&gt;
-&lt;div class="mac-timeline-date"&gt;初级教程&lt;/div&gt;
+&lt;div class="mac-timeline-date"&gt;工具已上线&lt;/div&gt;
 &lt;div class="mac-timeline-node"&gt;&lt;/div&gt;
 &lt;div class="mac-timeline-content"&gt;
-&lt;h3 class="mac-timeline-title"&gt;Unity 引擎汉化教程&lt;/h3&gt;
-&lt;div class="mac-timeline-desc"&gt;不少水友问的 Unity 教程一直在抽空整理，不需要任何代码基础。核心流程就是安装工具、调用 API 密钥与游戏内实时翻译。我会尽量把图文做到通俗易懂，哪怕小白也能照猫画虎。虽然 Unity 受众偏少，但这手艺有就是锦上添花。&lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;div class="mac-timeline-item"&gt;
-&lt;div class="mac-timeline-date"&gt;进阶教程&lt;/div&gt;
-&lt;div class="mac-timeline-node"&gt;&lt;/div&gt;
-&lt;div class="mac-timeline-content"&gt;
-&lt;h3 class="mac-timeline-title"&gt;Ren&amp;#39;Py 引擎与 AI 辅助&lt;/h3&gt;
-&lt;div class="mac-timeline-desc"&gt;这个需要一定的代码基础。不过现在有了强大的 Agent 智能体辅助，很多繁琐流程都可以让 AI 自动化处理。主要是不同作者的存档与代码习惯差异很大，后面我会配合进阶思路慢慢整理。&lt;/div&gt;
+&lt;h3 class="mac-timeline-title"&gt;Ren&amp;#39;Py 汉化工具 v1.0&lt;/h3&gt;
+&lt;div class="mac-timeline-desc"&gt;之前说的教程直接做成 &lt;strong&gt;&lt;a class="link" href="https://luoqian29.github.io/p/renpy/" &gt;Ren'Py 汉化工具 v1.0&lt;/a&gt;&lt;/strong&gt; 了，接免费模型或自备 Token 就能自己翻。Unity 教程目前先搁置。&lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
@@ -61,16 +49,16 @@ alt="封面图"
 &lt;span class="mac-list-key"&gt;微信联系&lt;/span&gt;
 &lt;/div&gt;
 &lt;div class="mac-list-right"&gt;
-&lt;span class="mac-list-value"&gt;&lt;code&gt;luoqian292929&lt;/code&gt; [加好友直接发送问题截图]&lt;/span&gt;
+&lt;span class="mac-list-value"&gt;&lt;code&gt;luoqian292929&lt;/code&gt;（发问题截图）&lt;/span&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="mac-list-item"&gt;
 &lt;div class="mac-list-left"&gt;
-&lt;span class="mac-list-key"&gt;动态频道&lt;/span&gt;
+&lt;span class="mac-list-key"&gt;TG 频道&lt;/span&gt;
 &lt;/div&gt;
 &lt;div class="mac-list-right"&gt;
-&lt;span class="mac-list-value"&gt;欢迎关注 &lt;a class="link" href="https://t.me/&amp;#43;tb_8juFEZGllMjFl" target="_blank" rel="noopener"
-&gt;Telegram 频道&lt;/a&gt; 获取最新补丁发布与通知&lt;/span&gt;
+&lt;span class="mac-list-value"&gt;&lt;a class="link" href="https://t.me/yiluoguiqian" target="_blank" rel="noopener"
+&gt;一落归谦 @yiluoguiqian&lt;/a&gt;（资源同步，支持搜索）&lt;/span&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="mac-list-item"&gt;
@@ -78,7 +66,7 @@ alt="封面图"
 &lt;span class="mac-list-key"&gt;问题反馈&lt;/span&gt;
 &lt;/div&gt;
 &lt;div class="mac-list-right"&gt;
-&lt;span class="mac-list-value"&gt;补丁报错、译文异常或失效，欢迎在博文下方评论&lt;/span&gt;
+&lt;span class="mac-list-value"&gt;补丁报错或失效，直接在评论区留言&lt;/span&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;</description></item><item><title>高质量高性价比VPN魔法推荐</title><link>https://luoqian29.github.io/p/vpn/</link><pubDate>Wed, 22 Jul 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/vpn/</guid><description>&lt;img src="https://pbs.twimg.com/media/HPW5OVyaIAALolG?format=jpg&amp;name=4096x4096" alt="Featured image of post 高质量高性价比VPN魔法推荐" /&gt;&lt;h1 id="高质量高性价比vpn魔法推荐"&gt;高质量高性价比VPN魔法推荐
@@ -7591,8 +7579,6 @@ alt="封面图"
 &lt;hr&gt;
 &lt;h1 id="overview"&gt;Overview
 &lt;/h1&gt;&lt;p&gt;You are a highly anticipated up and coming volleyball star. Or rather, you were up until you destroyed your shoulder and your prospects along with it by overworking yourself. Now you're just a nobody who drowned your sorrows away with a series of poor life choices.&lt;/p&gt;
-&lt;details&gt;
-&lt;summary&gt;Spoiler&lt;/summary&gt;
 &lt;p&gt;This story takes place after a wake up call following a year of wallowing in despair with a life that spiralled downhill under the shadow of the star volleyball prospect you once were. You have just received a vague invitation for a meeting from the Dean of Baskerville State University, a highly prestigious university, regarding a potential scholarship when no other universities would give the current you a second glance.&lt;br&gt;
 The condition of this scholarship however would turn out to be facing your demons as you return to the sport you turned your back on in a new role, becoming the coach of the school's women's volleyball team.&lt;br&gt;
 But little did you know that facing your demons would be the easiest part of this task as the team is riddled with fatal problems, each threatening to end your scholarship left, right, and centre! Yet by earnestly facing these girls and their issues with your eyes wide open, you might just end up growing in a way you never thought you would. Are you ready to coach the BSU Wild Cats and lead them to victory?&lt;/p&gt;</description></item><item><title>Origin Story 起源故事（嘿炮纠插队）</title><link>https://luoqian29.github.io/p/originstory/</link><pubDate>Wed, 30 Sep 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/originstory/</guid><description>&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3942470/extras/982ac6512f27a38337874e3637a5998d.avif?t=1787143513" alt="Featured image of post Origin Story 起源故事（嘿炮纠插队）" /&gt;&lt;h1 id="origin-story-s2-v0101-jdor"&gt;Origin Story [S2 v0.10.1] [JDOR]
@@ -9867,7 +9853,7 @@ alt="爱赞助整体概况"
 &gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id="杂谈与由衷致谢"&gt;杂谈与由衷致谢
-&lt;/h2&gt;&lt;p&gt;由衷感谢以上所有投喂过的水友啊！特别感谢！虽然钱财不多，但是心意满满。落谦也不会辜负大家的诚意，后续会尽量为大家更新的，哈哈。&lt;/p&gt;</description></item><item><title>Eldoria 从异世界反向穿越至全是日漫角色地球的生活</title><link>https://luoqian29.github.io/p/eldoria/</link><pubDate>Tue, 30 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/eldoria/</guid><description>&lt;img src="https://pbs.twimg.com/media/HMDoUtTWMAAsci_?format=jpg&amp;name=large" alt="Featured image of post Eldoria 从异世界反向穿越至全是日漫角色地球的生活" /&gt;&lt;h1 id="eldoria-v01-dreamveil"&gt;Eldoria [v0.1] [Dreamveil]
+&lt;/h2&gt;&lt;p&gt;由衷感谢以上所有投喂过的老哥，心意我都记着，后面有空会继续随缘更新。&lt;/p&gt;</description></item><item><title>Eldoria 从异世界反向穿越至全是日漫角色地球的生活</title><link>https://luoqian29.github.io/p/eldoria/</link><pubDate>Tue, 30 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/eldoria/</guid><description>&lt;img src="https://pbs.twimg.com/media/HMDoUtTWMAAsci_?format=jpg&amp;name=large" alt="Featured image of post Eldoria 从异世界反向穿越至全是日漫角色地球的生活" /&gt;&lt;h1 id="eldoria-v01-dreamveil"&gt;Eldoria [v0.1] [Dreamveil]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HMDoXPrWwAE3KI5?format=jpg&amp;amp;name=4096x4096"
 loading="lazy"
 alt="封面图"
@@ -13972,9 +13958,51 @@ loading="lazy"
 alt="封面图"
 &gt;&lt;/p&gt;
 &lt;hr&gt;
-&lt;h2 id="博客一周年记"&gt;博客一周年记
-&lt;/h2&gt;&lt;p&gt;不知不觉，距离博客搭建已经快满一周年了。&lt;br&gt;
-从最开始只有两三个粗糙的小补丁，到今天累计沉淀了近 200 部作品，经历过很多通宵肝代码的兴奋，也承受过不少莫名其妙的非议。站在一周年的节点，跟各位老哥敞开心扉聊聊这一年来的心路历程、技术沉淀与后续的佛系安排。&lt;/p&gt;</description></item><item><title>Color of My Sound 我声音的颜色</title><link>https://luoqian29.github.io/p/colorofmysound/</link><pubDate>Tue, 23 Dec 2025 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/colorofmysound/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzExMjU0NDU0LnBuZw==/original/nCuyto.png" alt="Featured image of post Color of My Sound 我声音的颜色" /&gt;&lt;h1 id="color-of-my-sound-ch4a-gallant-trombe"&gt;Color of My Sound [Ch.4a] [Gallant Trombe]
+&lt;h2 id="写在前面"&gt;写在前面
+&lt;/h2&gt;&lt;p&gt;从最早两三个小补丁到现在 380 多部，中间折腾过不少代码，也遇过不少闲话。简单记几句怎么开始的，以及后面的打算。&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="一路过来"&gt;一路过来
+&lt;/h2&gt;&lt;div class="mac-timeline"&gt;
+&lt;div class="mac-timeline-item"&gt;
+&lt;div class="mac-timeline-date"&gt;最初的起点&lt;/div&gt;
+&lt;div class="mac-timeline-node"&gt;&lt;/div&gt;
+&lt;div class="mac-timeline-content"&gt;
+&lt;h3 class="mac-timeline-title"&gt;初衷与技术沉淀&lt;/h3&gt;
+&lt;div class="mac-timeline-desc"&gt;最早做补丁很简单，就是以前在抖音播午夜场时，发现不少水友找不到汉化。那会儿刚好大模型便宜，自己买了不少 Token 跑了一百多部，平时忙没空玩，放硬盘吃灰不如顺手打包分享。&lt;br&gt;
+后面为了把补丁和博客弄顺，慢慢学会了写脚本、搭网站，也开始用 Antigravity、Codex 这些 AI 工具帮忙。&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="mac-timeline-item"&gt;
+&lt;div class="mac-timeline-date"&gt;现在&lt;/div&gt;
+&lt;div class="mac-timeline-node"&gt;&lt;/div&gt;
+&lt;div class="mac-timeline-content"&gt;
+&lt;h3 class="mac-timeline-title"&gt;380 多部，能看懂顺畅就行&lt;/h3&gt;
+&lt;div class="mac-timeline-desc"&gt;一路断断续续更到现在已经 380 多部了。我做汉化的标准一直没变：达不到官中团队的水准，但剧情通顺、能正常玩明白就够了。&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="mac-timeline-item"&gt;
+&lt;div class="mac-timeline-date"&gt;为什么不全精润&lt;/div&gt;
+&lt;div class="mac-timeline-node"&gt;&lt;/div&gt;
+&lt;div class="mac-timeline-content"&gt;
+&lt;h3 class="mac-timeline-title"&gt;太费时间也烧钱&lt;/h3&gt;
+&lt;div class="mac-timeline-desc"&gt;AI 意译跑得快，一小时能弄两三部；但精润要逐句对人设和语境，大作动辄耗半个月，Token 开销也高得多。&lt;br&gt;
+所以大部分作品做意译或简润就够玩了，只有《老婆学院》《喃喃自语》《康乃馨俱乐部》这种少数作品才会花大力气精润和修图。&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="mac-timeline-item"&gt;
+&lt;div class="mac-timeline-date"&gt;后面怎么走&lt;/div&gt;
+&lt;div class="mac-timeline-node"&gt;&lt;/div&gt;
+&lt;div class="mac-timeline-content"&gt;
+&lt;h3 class="mac-timeline-title"&gt;且玩且珍惜&lt;/h3&gt;
+&lt;div class="mac-timeline-desc"&gt;平时也有自己的生活和工作，之前砸了太多业余时间进去，还遇过不少造谣和闲话，确实累了。&lt;br&gt;
+现在就保持佛系随缘，能走多远算多远，感谢一路理解的老哥。&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;hr&gt;
+&lt;h2 id="结语"&gt;结语
+&lt;/h2&gt;&lt;aside class="reading-notice" role="note"&gt;
+&lt;p&gt;感谢一路陪伴的老哥，且玩且珍惜，祝大家玩得开心！&lt;/p&gt;</description></item><item><title>Color of My Sound 我声音的颜色</title><link>https://luoqian29.github.io/p/colorofmysound/</link><pubDate>Tue, 23 Dec 2025 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/colorofmysound/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzExMjU0NDU0LnBuZw==/original/nCuyto.png" alt="Featured image of post Color of My Sound 我声音的颜色" /&gt;&lt;h1 id="color-of-my-sound-ch4a-gallant-trombe"&gt;Color of My Sound [Ch.4a] [Gallant Trombe]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://img.itch.zone/aW1hZ2UvMTkxNDc1MC8xMTI1NDExOS5wbmc=/original/yme0tc.png"
 loading="lazy"
 alt="封面图"
