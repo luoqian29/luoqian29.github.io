@@ -74,16 +74,16 @@ alt="封面图"
 loading="lazy"
 alt="封面图"
 &gt;&lt;/p&gt;
-&lt;h2 id="为什么需要科学上网"&gt;为什么需要科学上网
-&lt;/h2&gt;&lt;p&gt;平时不管是访问海外游戏作者的原发帖、获取第一手更新日志、关注 Telegram 频道动态，还是高速拉取海外网盘资源、调用 GPT 与 Gemini 等 AI 工具，稳定干净的网络都是必备基建。&lt;br&gt;
-工欲善其事，必先利其器。今天给各位老哥推荐我自己常年自用、且性价比极高的科学上网工具。&lt;/p&gt;</description></item><item><title>关于 AI 汉化算力成本与“免费充电”求助说明</title><link>https://luoqian29.github.io/p/api/</link><pubDate>Fri, 21 Aug 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/api/</guid><description>&lt;img src="https://i.ibb.co/23BrrNsW/API-cover-banner.png" alt="Featured image of post 关于 AI 汉化算力成本与“免费充电”求助说明" /&gt;&lt;h1 id="关于-ai-汉化算力成本与免费充电求助"&gt;关于 AI 汉化算力成本与免费充电求助
+&lt;h2 id="为什么需要魔法"&gt;为什么需要魔法
+&lt;/h2&gt;&lt;p&gt;不管是进 F95 看原帖、关注 TG 频道、下海外网盘，还是用 ChatGPT、Gemini 这些工具，都离不开梯子。这篇就写一下我平时自用、觉得性价比挺高的一款。&lt;/p&gt;</description></item><item><title>关于 AI 汉化算力成本与“免费充电”求助说明</title><link>https://luoqian29.github.io/p/api/</link><pubDate>Fri, 21 Aug 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/api/</guid><description>&lt;img src="https://i.ibb.co/23BrrNsW/API-cover-banner.png" alt="Featured image of post 关于 AI 汉化算力成本与“免费充电”求助说明" /&gt;&lt;h1 id="关于-ai-汉化算力成本与免费充电求助"&gt;关于 AI 汉化算力成本与免费充电求助
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://i.ibb.co/9HpFvMrw/API-cover-16x9.png"
 loading="lazy"
 alt="封面图"
 &gt;&lt;/p&gt;
 &lt;hr&gt;
-&lt;h2 id="死磕质量与算力成本真相"&gt;死磕质量与算力成本真相
-&lt;/h2&gt;&lt;p&gt;为了彻底消灭机翻幻觉、生硬语病与错乱的人称代词，目前博客所有的 AI 汉化与精修补丁均采用 &lt;strong&gt;DeepSeek API&lt;/strong&gt; 等旗舰大模型跑批翻译与润色，并持续翻新早期旧作品。&lt;/p&gt;</description></item><item><title>Ren'Py 汉化工具 v1.0 [WebUI 桌面版]</title><link>https://luoqian29.github.io/p/renpy/</link><pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/renpy/</guid><description>&lt;img src="https://i.ibb.co/tM5qTQ2B/cover-blog.png" alt="Featured image of post Ren'Py 汉化工具 v1.0 [WebUI 桌面版]" /&gt;&lt;h1 id="renpy-汉化工具-v10-webui-桌面版"&gt;Ren'Py 汉化工具 v1.0 [WebUI 桌面版]
+&lt;h2 id="算力成本摆在这里"&gt;算力成本摆在这里
+&lt;/h2&gt;&lt;p&gt;为了让翻译少点幻觉、语病和人称错乱，现在博客的汉化补丁基本都是跑 &lt;strong&gt;DeepSeek API&lt;/strong&gt; 出来的，部分老游戏也会抽空翻新。&lt;/p&gt;
+&lt;p&gt;翻译质量上去了，开销也跟着上去了。视觉小说字数普遍不少，每次跑 API 都在扣钱。&lt;/p&gt;</description></item><item><title>Ren'Py 汉化工具 v1.0 [WebUI 桌面版]</title><link>https://luoqian29.github.io/p/renpy/</link><pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/renpy/</guid><description>&lt;img src="https://i.ibb.co/tM5qTQ2B/cover-blog.png" alt="Featured image of post Ren'Py 汉化工具 v1.0 [WebUI 桌面版]" /&gt;&lt;h1 id="renpy-汉化工具-v10-webui-桌面版"&gt;Ren'Py 汉化工具 v1.0 [WebUI 桌面版]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://i.ibb.co/hRq13pjc/cover-16x9.png"
 loading="lazy"
 alt="封面图"
@@ -636,9 +636,9 @@ To do so he moves in with them and you can probably guess the rest.​&lt;/p&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Affexon</title><link>https://luoqian29.github.io/p/affexon/</link><pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/affexon/</guid><description>&lt;img src="https://i.ibb.co/7JH4DYDG/bannerv02.avif" alt="Featured image of post Affexon " /&gt;&lt;h1 id="affexon-v035-naughtydeveloper"&gt;Affexon [v0.35] [NaughtyDeveloper]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Affexon</title><link>https://luoqian29.github.io/p/affexon/</link><pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/affexon/</guid><description>&lt;img src="https://i.ibb.co/7JH4DYDG/bannerv02.avif" alt="Featured image of post Affexon " /&gt;&lt;h1 id="affexon-v035-naughtydeveloper"&gt;Affexon [v0.35] [NaughtyDeveloper]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://i.ibb.co/LzVN8QKz/ch01-event13-117.avif"
 loading="lazy"
 alt="1"
@@ -684,9 +684,9 @@ alt="1"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Acquainted 相识</title><link>https://luoqian29.github.io/p/acquainted/</link><pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/acquainted/</guid><description>&lt;img src="https://pbs.twimg.com/profile_banners/1364108971984969728/1660446556/1500x500" alt="Featured image of post Acquainted 相识" /&gt;&lt;h1 id="acquainted-ch-1-v010-yuno-gasai"&gt;Acquainted [Ch. 1 v0.1.0] [Yuno Gasai]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Acquainted 相识</title><link>https://luoqian29.github.io/p/acquainted/</link><pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/acquainted/</guid><description>&lt;img src="https://pbs.twimg.com/profile_banners/1364108971984969728/1660446556/1500x500" alt="Featured image of post Acquainted 相识" /&gt;&lt;h1 id="acquainted-ch-1-v010-yuno-gasai"&gt;Acquainted [Ch. 1 v0.1.0] [Yuno Gasai]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Fnly3xtaAAEyHwj?format=jpg&amp;amp;name=medium"
 loading="lazy"
 alt="1"
@@ -1253,9 +1253,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>In a Scent 于香气之中</title><link>https://luoqian29.github.io/p/inascent/</link><pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/inascent/</guid><description>&lt;img src="https://i.ibb.co/RkWCFcb1/Ia-S-banner2.gif" alt="Featured image of post In a Scent 于香气之中" /&gt;&lt;h1 id="in-a-scent-ep-4-part-1-v1035-domiek"&gt;In a Scent [Ep. 4 Part 1 v1.035] [Domiek]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>In a Scent 于香气之中</title><link>https://luoqian29.github.io/p/inascent/</link><pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/inascent/</guid><description>&lt;img src="https://i.ibb.co/RkWCFcb1/Ia-S-banner2.gif" alt="Featured image of post In a Scent 于香气之中" /&gt;&lt;h1 id="in-a-scent-ep-4-part-1-v1035-domiek"&gt;In a Scent [Ep. 4 Part 1 v1.035] [Domiek]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://i.ibb.co/Z67kT5zL/cuck-gary-idle.webp"
 loading="lazy"
 alt="cuck-gary-idle.webp"
@@ -3933,9 +3933,9 @@ And of course, date the girls. It's up to you to become the heartbreaker or the 
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Red Lucy 红露西</title><link>https://luoqian29.github.io/p/redlucy/</link><pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/redlucy/</guid><description>&lt;img src="https://i.ibb.co/B5xfTzph/1664799982978.avif" alt="Featured image of post Red Lucy 红露西" /&gt;&lt;h1 id="red-lucy-v09-lefrench"&gt;Red Lucy [v0.9] [LeFrench]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Red Lucy 红露西</title><link>https://luoqian29.github.io/p/redlucy/</link><pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/redlucy/</guid><description>&lt;img src="https://i.ibb.co/B5xfTzph/1664799982978.avif" alt="Featured image of post Red Lucy 红露西" /&gt;&lt;h1 id="red-lucy-v09-lefrench"&gt;Red Lucy [v0.9] [LeFrench]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://img.itch.zone/aW1hZ2UvMjIzMjk1Ny8xMzI3NDUxMy5qcGc=/original/8frhvo.jpg"
 loading="lazy"
 alt="v0-1-467.webp"
@@ -4044,9 +4044,9 @@ Come take over a famous resort owned by your late father! Earn tons of money by 
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Where It All Began 始于何处</title><link>https://luoqian29.github.io/p/whereitallbegan/</link><pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/whereitallbegan/</guid><description>&lt;img src="https://clan.fastly.steamstatic.com/images/45004832/332bd33e7e8ce3e53514df66ecd7cfd4926869ef_960x311.png" alt="Featured image of post Where It All Began 始于何处" /&gt;&lt;h1 id="where-it-all-began-s1-ch4-fix-1-steam-oceanlab"&gt;Where It All Began [S1 Ch.4 Fix 1 Steam] [Oceanlab]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Where It All Began 始于何处</title><link>https://luoqian29.github.io/p/whereitallbegan/</link><pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/whereitallbegan/</guid><description>&lt;img src="https://clan.fastly.steamstatic.com/images/45004832/332bd33e7e8ce3e53514df66ecd7cfd4926869ef_960x311.png" alt="Featured image of post Where It All Began 始于何处" /&gt;&lt;h1 id="where-it-all-began-s1-ch4-fix-1-steam-oceanlab"&gt;Where It All Began [S1 Ch.4 Fix 1 Steam] [Oceanlab]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://clan.fastly.steamstatic.com/images//45004832/db865116c2b4fb51dc3c847cc3b42865fa75ebc3.jpg"
 loading="lazy"
 alt="封面图"
@@ -4889,9 +4889,9 @@ No matter what you choose, you'll feel the heat.​&lt;/p&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Driven by Desire 欲望驱动</title><link>https://luoqian29.github.io/p/drivenbydesire/</link><pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/drivenbydesire/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzI2NDg1MTM2LnBuZw==/original/mUwNb%2F.png" alt="Featured image of post Driven by Desire 欲望驱动" /&gt;&lt;h1 id="driven-by-desire-v060-kloppstyle"&gt;Driven by Desire [v0.6.0] [KloppStyle]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Driven by Desire 欲望驱动</title><link>https://luoqian29.github.io/p/drivenbydesire/</link><pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/drivenbydesire/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzI2NDg1MTM2LnBuZw==/original/mUwNb%2F.png" alt="Featured image of post Driven by Desire 欲望驱动" /&gt;&lt;h1 id="driven-by-desire-v060-kloppstyle"&gt;Driven by Desire [v0.6.0] [KloppStyle]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://img.itch.zone/aW1nLzI2NDg1MTM2LnBuZw==/original/mUwNb%2F.png"
 loading="lazy"
 alt="封面图"
@@ -5346,9 +5346,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>The Wants of Summer 夏日期许</title><link>https://luoqian29.github.io/p/thewantsofsummer/</link><pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/thewantsofsummer/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzI0OTc3NDg4LnBuZw==/original/h2bsx3.png" alt="Featured image of post The Wants of Summer 夏日期许" /&gt;&lt;h1 id="the-wants-of-summer-v079p-goldengob"&gt;The Wants of Summer [v0.79P] [GoldenGob]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>The Wants of Summer 夏日期许</title><link>https://luoqian29.github.io/p/thewantsofsummer/</link><pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/thewantsofsummer/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzI0OTc3NDg4LnBuZw==/original/h2bsx3.png" alt="Featured image of post The Wants of Summer 夏日期许" /&gt;&lt;h1 id="the-wants-of-summer-v079p-goldengob"&gt;The Wants of Summer [v0.79P] [GoldenGob]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HJ1bIIdWIAAvPNH?format=jpg&amp;amp;name=4096x4096"
 loading="lazy"
 alt="封面图"
@@ -5401,9 +5401,9 @@ Meanwhile, he'll have some fun.​&lt;/p&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Another Chance 重生机会</title><link>https://luoqian29.github.io/p/anotherchance/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/anotherchance/</guid><description>&lt;img src="https://i.ibb.co/HTPSbV6t/Banner.avif" alt="Featured image of post Another Chance 重生机会" /&gt;&lt;h1 id="another-chance-v168-timewizardstudios"&gt;Another Chance [v1.68] [TimeWizardStudios]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Another Chance 重生机会</title><link>https://luoqian29.github.io/p/anotherchance/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/anotherchance/</guid><description>&lt;img src="https://i.ibb.co/HTPSbV6t/Banner.avif" alt="Featured image of post Another Chance 重生机会" /&gt;&lt;h1 id="another-chance-v168-timewizardstudios"&gt;Another Chance [v1.68] [TimeWizardStudios]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://i.imgur.com/oSP55uj.gif"
 loading="lazy"
 alt="封面图"
@@ -5462,9 +5462,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Forbidden Thoughts 禁忌之念</title><link>https://luoqian29.github.io/p/forbiddenthoughts/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/forbiddenthoughts/</guid><description>&lt;img src="https://i.ibb.co/kVMZvcgJ/output.gif" alt="Featured image of post Forbidden Thoughts 禁忌之念" /&gt;&lt;h1 id="forbidden-thoughts-ch2-up7-ren3d"&gt;Forbidden Thoughts [Ch.2 Up.7] [REN3D]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Forbidden Thoughts 禁忌之念</title><link>https://luoqian29.github.io/p/forbiddenthoughts/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/forbiddenthoughts/</guid><description>&lt;img src="https://i.ibb.co/kVMZvcgJ/output.gif" alt="Featured image of post Forbidden Thoughts 禁忌之念" /&gt;&lt;h1 id="forbidden-thoughts-ch2-up7-ren3d"&gt;Forbidden Thoughts [Ch.2 Up.7] [REN3D]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://img.itch.zone/aW1hZ2UvNDE2NDIwMS8yODQzMDc0Ni5qcGc=/original/xjhw%2FY.jpg"
 loading="lazy"
 alt="封面图"
@@ -5570,9 +5570,9 @@ You play as a human farmer in this lighthearted comedy adventure featuring plent
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Rick and Morty: Another Way Home 瑞克和莫蒂同人</title><link>https://luoqian29.github.io/p/rmawh/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/rmawh/</guid><description>&lt;img src="https://files.catbox.moe/lor46n.jpg" alt="Featured image of post Rick and Morty: Another Way Home 瑞克和莫蒂同人" /&gt;&lt;h1 id="rick-and-morty-another-way-home-r441-night-mirror"&gt;Rick and Morty: Another Way Home [r4.4.1] [Night Mirror]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Rick and Morty: Another Way Home 瑞克和莫蒂同人</title><link>https://luoqian29.github.io/p/rmawh/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/rmawh/</guid><description>&lt;img src="https://files.catbox.moe/lor46n.jpg" alt="Featured image of post Rick and Morty: Another Way Home 瑞克和莫蒂同人" /&gt;&lt;h1 id="rick-and-morty-another-way-home-r441-night-mirror"&gt;Rick and Morty: Another Way Home [r4.4.1] [Night Mirror]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://files.catbox.moe/lor46n.jpg"
 loading="lazy"
 alt="封面图"
@@ -5675,9 +5675,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>A Man for All 万众属目</title><link>https://luoqian29.github.io/p/amanforall/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/amanforall/</guid><description>&lt;img src="https://i.ibb.co/nNZF5qxh/f95-banner-05.avif" alt="Featured image of post A Man for All 万众属目" /&gt;&lt;h1 id="a-man-for-all-ep19-venus-waltz"&gt;A Man for All [Ep.19] [Venus Waltz]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>A Man for All 万众属目</title><link>https://luoqian29.github.io/p/amanforall/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/amanforall/</guid><description>&lt;img src="https://i.ibb.co/nNZF5qxh/f95-banner-05.avif" alt="Featured image of post A Man for All 万众属目" /&gt;&lt;h1 id="a-man-for-all-ep19-venus-waltz"&gt;A Man for All [Ep.19] [Venus Waltz]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://i.ibb.co/d0ddcHYp/screenshot0001.png"
 loading="lazy"
 alt="v0-1-467.webp"
@@ -5733,9 +5733,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Semi Precious 半宝石般珍贵且略带鲁莽</title><link>https://luoqian29.github.io/p/semiprecious/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/semiprecious/</guid><description>&lt;img src="https://i.ibb.co/VY19p6KN/f95bannerfull.webp" alt="Featured image of post Semi Precious 半宝石般珍贵且略带鲁莽" /&gt;&lt;h1 id="semi-precious-and-kind-of-reckless-v02-lucia_"&gt;Semi-Precious and kind of Reckless [v0.2] [lucia_]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Semi Precious 半宝石般珍贵且略带鲁莽</title><link>https://luoqian29.github.io/p/semiprecious/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/semiprecious/</guid><description>&lt;img src="https://i.ibb.co/VY19p6KN/f95bannerfull.webp" alt="Featured image of post Semi Precious 半宝石般珍贵且略带鲁莽" /&gt;&lt;h1 id="semi-precious-and-kind-of-reckless-v02-lucia_"&gt;Semi-Precious and kind of Reckless [v0.2] [lucia_]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://img.itch.zone/aW1nLzMxNTQ4MDEwLmpwZw==/original/wmIW5s.jpg"
 loading="lazy"
 alt="v0-1-467.webp"
@@ -5973,9 +5973,9 @@ At its heart is our hero CJ, who reunites with his childhood friends after years
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Rebel Duet 叛逆二重奏</title><link>https://luoqian29.github.io/p/rebelduet/</link><pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/rebelduet/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzI5MjI0NDAxLnBuZw==/original/9UYsF5.png" alt="Featured image of post Rebel Duet 叛逆二重奏" /&gt;&lt;h1 id="rebel-duet-v015-iondivvy"&gt;Rebel Duet [v0.15] [ionDivvy]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Rebel Duet 叛逆二重奏</title><link>https://luoqian29.github.io/p/rebelduet/</link><pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/rebelduet/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzI5MjI0NDAxLnBuZw==/original/9UYsF5.png" alt="Featured image of post Rebel Duet 叛逆二重奏" /&gt;&lt;h1 id="rebel-duet-v015-iondivvy"&gt;Rebel Duet [v0.15] [ionDivvy]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://clan.fastly.steamstatic.com/images//44741170/abf5fc5b1b44df055399b201e6a89aede2bf75ca.jpg"
 loading="lazy"
 alt="v0-1-467.webp"
@@ -6042,9 +6042,9 @@ alt="screenshot0001.png"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>My Best Deal 女神的最佳交易</title><link>https://luoqian29.github.io/p/mybestdeal/</link><pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/mybestdeal/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzExNDk5NTQzLnBuZw==/original/gvTvGH.png" alt="Featured image of post My Best Deal 女神的最佳交易" /&gt;&lt;h1 id="my-best-deal-v49-pirot-king"&gt;My Best Deal [v4.9] [Pirot King]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>My Best Deal 女神的最佳交易</title><link>https://luoqian29.github.io/p/mybestdeal/</link><pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/mybestdeal/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzExNDk5NTQzLnBuZw==/original/gvTvGH.png" alt="Featured image of post My Best Deal 女神的最佳交易" /&gt;&lt;h1 id="my-best-deal-v49-pirot-king"&gt;My Best Deal [v4.9] [Pirot King]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://img.itch.zone/aW1nLzI1OTYxMTcwLmdpZg==/original/LlVJh2.gif"
 loading="lazy"
 alt="封面图"
@@ -6203,9 +6203,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>TwoWeekNotice 两周通知</title><link>https://luoqian29.github.io/p/twoweeknotice/</link><pubDate>Sun, 22 Nov 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/twoweeknotice/</guid><description>&lt;img src="https://pbs.twimg.com/profile_banners/1377762636239147011/1783262679/1500x500" alt="Featured image of post TwoWeekNotice 两周通知" /&gt;&lt;h1 id="two-week-notice-v10-recluse"&gt;Two Week Notice [v1.0] [Recluse]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>TwoWeekNotice 两周通知</title><link>https://luoqian29.github.io/p/twoweeknotice/</link><pubDate>Sun, 22 Nov 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/twoweeknotice/</guid><description>&lt;img src="https://pbs.twimg.com/profile_banners/1377762636239147011/1783262679/1500x500" alt="Featured image of post TwoWeekNotice 两周通知" /&gt;&lt;h1 id="two-week-notice-v10-recluse"&gt;Two Week Notice [v1.0] [Recluse]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://img.itch.zone/aW1hZ2UvNDkxMTUzNi8yOTU3NzM4MC5wbmc=/original/8KWH7H.png"
 loading="lazy"
 alt="封面图"
@@ -6606,9 +6606,9 @@ alt="Gallery45.webp"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>The Veil 帷幕</title><link>https://luoqian29.github.io/p/theveil/</link><pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/theveil/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzI1ODQ3NDUwLnBuZw==/original/6%2Bw0EH.png" alt="Featured image of post The Veil 帷幕" /&gt;&lt;h1 id="the-veil-v040-mrshaxy"&gt;The Veil [v0.4.0] [Mr.Shaxy]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>The Veil 帷幕</title><link>https://luoqian29.github.io/p/theveil/</link><pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/theveil/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzI1ODQ3NDUwLnBuZw==/original/6%2Bw0EH.png" alt="Featured image of post The Veil 帷幕" /&gt;&lt;h1 id="the-veil-v040-mrshaxy"&gt;The Veil [v0.4.0] [Mr.Shaxy]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://img.itch.zone/aW1hZ2UvMzA0MjU4OS8zMjI0OTQwMi5qcGc=/original/MYgScP.jpg"
 loading="lazy"
 alt="封面图"
@@ -6745,9 +6745,9 @@ This is where your journey begins…​&lt;/p&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Summer Scent 夏日芬芳</title><link>https://luoqian29.github.io/p/summerscent/</link><pubDate>Tue, 17 Nov 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/summerscent/</guid><description>&lt;img src="https://clan.fastly.steamstatic.com/images/45101244/fc61226d1097803d53618e4482c07d6b115243e7_960x311.png" alt="Featured image of post Summer Scent 夏日芬芳" /&gt;&lt;h1 id="summer-scent-v068-p1b-steam-the-naughty-captain"&gt;Summer Scent [v0.6.8 P1b Steam] [The Naughty Captain]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Summer Scent 夏日芬芳</title><link>https://luoqian29.github.io/p/summerscent/</link><pubDate>Tue, 17 Nov 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/summerscent/</guid><description>&lt;img src="https://clan.fastly.steamstatic.com/images/45101244/fc61226d1097803d53618e4482c07d6b115243e7_960x311.png" alt="Featured image of post Summer Scent 夏日芬芳" /&gt;&lt;h1 id="summer-scent-v068-p1b-steam-the-naughty-captain"&gt;Summer Scent [v0.6.8 P1b Steam] [The Naughty Captain]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/45101244/fc61226d1097803d53618e4482c07d6b115243e7_960x311.png"
 loading="lazy"
 alt="封面图"
@@ -8381,9 +8381,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>A College of Thirst &amp; Claws 饥渴与利爪学院</title><link>https://luoqian29.github.io/p/acollegeofthirstandclaws/</link><pubDate>Wed, 26 Aug 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/acollegeofthirstandclaws/</guid><description>&lt;img src="https://files.catbox.moe/pttezj.png" alt="Featured image of post A College of Thirst &amp; Claws 饥渴与利爪学院" /&gt;&lt;h1 id="a-college-of-thirst--claws-v001-ea-septcloud"&gt;A College of Thirst &amp;amp; Claws [v0.01 EA] [SeptCloud]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>A College of Thirst &amp; Claws 饥渴与利爪学院</title><link>https://luoqian29.github.io/p/acollegeofthirstandclaws/</link><pubDate>Wed, 26 Aug 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/acollegeofthirstandclaws/</guid><description>&lt;img src="https://files.catbox.moe/pttezj.png" alt="Featured image of post A College of Thirst &amp; Claws 饥渴与利爪学院" /&gt;&lt;h1 id="a-college-of-thirst--claws-v001-ea-septcloud"&gt;A College of Thirst &amp;amp; Claws [v0.01 EA] [SeptCloud]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HQl80-MXUAAwcFM?format=jpg&amp;amp;name=large"
 loading="lazy"
 alt="封面图"
@@ -8613,9 +8613,9 @@ This is an original story, starting with two chapters. The first chapter is avai
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Only by Touch 唯有触碰</title><link>https://luoqian29.github.io/p/onlybytouch/</link><pubDate>Wed, 05 Aug 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/onlybytouch/</guid><description>&lt;img src="https://pbs.twimg.com/media/HO8sh9FagAANCNz?format=jpg&amp;name=4096x4096" alt="Featured image of post Only by Touch 唯有触碰" /&gt;&lt;h1 id="only-by-touch-v01-pixelslab"&gt;Only by Touch [v0.1] [PixelsLab]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Only by Touch 唯有触碰</title><link>https://luoqian29.github.io/p/onlybytouch/</link><pubDate>Wed, 05 Aug 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/onlybytouch/</guid><description>&lt;img src="https://pbs.twimg.com/media/HO8sh9FagAANCNz?format=jpg&amp;name=4096x4096" alt="Featured image of post Only by Touch 唯有触碰" /&gt;&lt;h1 id="only-by-touch-v01-pixelslab"&gt;Only by Touch [v0.1] [PixelsLab]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4851980/a5c673375d6ad2220518e0ffcf98fe6dc0e8fdb7/ss_a5c673375d6ad2220518e0ffcf98fe6dc0e8fdb7.1920x1080.jpg?t=1785689436"
 loading="lazy"
 alt="封面图"
@@ -8887,9 +8887,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>He Maid Her Fall 妈妈为何这样</title><link>https://luoqian29.github.io/p/hemaidherfall/</link><pubDate>Fri, 24 Jul 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/hemaidherfall/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzIwNzQ3NDA4LmpwZw==/original/kFvzfV.jpg" alt="Featured image of post He Maid Her Fall 妈妈为何这样" /&gt;&lt;h1 id="he-maid-her-fall-v093-hangover-cat"&gt;He Maid Her Fall [v0.9.3] [Hangover Cat]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>He Maid Her Fall 妈妈为何这样</title><link>https://luoqian29.github.io/p/hemaidherfall/</link><pubDate>Fri, 24 Jul 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/hemaidherfall/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzIwNzQ3NDA4LmpwZw==/original/kFvzfV.jpg" alt="Featured image of post He Maid Her Fall 妈妈为何这样" /&gt;&lt;h1 id="he-maid-her-fall-v093-hangover-cat"&gt;He Maid Her Fall [v0.9.3] [Hangover Cat]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://img.itch.zone/aW1hZ2UvMzQ3NzU0Mi8yMDc0NzIzMC5qcGc=/original/hI3LI1.jpg"
 loading="lazy"
 alt="封面图"
@@ -9294,9 +9294,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>The Synthetic 合成</title><link>https://luoqian29.github.io/p/thesynthetic/</link><pubDate>Sat, 11 Jul 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/thesynthetic/</guid><description>&lt;img src="https://pbs.twimg.com/profile_banners/1727786519325196290/1700771847/1500x500" alt="Featured image of post The Synthetic 合成" /&gt;&lt;h1 id="the-synthetic-ep7-carbon"&gt;The Synthetic [Ep.7] [Carbon]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>The Synthetic 合成</title><link>https://luoqian29.github.io/p/thesynthetic/</link><pubDate>Sat, 11 Jul 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/thesynthetic/</guid><description>&lt;img src="https://pbs.twimg.com/profile_banners/1727786519325196290/1700771847/1500x500" alt="Featured image of post The Synthetic 合成" /&gt;&lt;h1 id="the-synthetic-ep7-carbon"&gt;The Synthetic [Ep.7] [Carbon]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/F_4GoUsWUAAp9VT?format=jpg&amp;amp;name=4096x4096"
 loading="lazy"
 alt="封面图"
@@ -9401,9 +9401,9 @@ title="YouTube Video"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Long Story Short 长话短说</title><link>https://luoqian29.github.io/p/longstoryshort/</link><pubDate>Tue, 07 Jul 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/longstoryshort/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzEwMTI1NzMzLnBuZw==/original/m%2FeT%2FX.png" alt="Featured image of post Long Story Short 长话短说" /&gt;&lt;h1 id="long-story-short-v011a01-ttrickgames"&gt;Long Story Short [v0.11a0.1] [TTrickGames]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Long Story Short 长话短说</title><link>https://luoqian29.github.io/p/longstoryshort/</link><pubDate>Tue, 07 Jul 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/longstoryshort/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzEwMTI1NzMzLnBuZw==/original/m%2FeT%2FX.png" alt="Featured image of post Long Story Short 长话短说" /&gt;&lt;h1 id="long-story-short-v011a01-ttrickgames"&gt;Long Story Short [v0.11a0.1] [TTrickGames]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/G35k7qHW0AA-Ixp?format=jpg&amp;amp;name=4096x4096"
 loading="lazy"
 alt="封面图"
@@ -9467,9 +9467,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Step Sis Is Kinda Horny?! 继妹有点欲？！</title><link>https://luoqian29.github.io/p/stepsisiskindahorny/</link><pubDate>Tue, 07 Jul 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/stepsisiskindahorny/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzI0NDI1ODIwLnBuZw==/original/%2B%2Fyxa9.png" alt="Featured image of post Step Sis Is Kinda Horny?! 继妹有点欲？！" /&gt;&lt;h1 id="step-sis-is-kinda-horny-v04-digitalewd"&gt;Step Sis Is Kinda Horny?! [v0.4] [DIGITALEWD]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Step Sis Is Kinda Horny?! 继妹有点欲？！</title><link>https://luoqian29.github.io/p/stepsisiskindahorny/</link><pubDate>Tue, 07 Jul 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/stepsisiskindahorny/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzI0NDI1ODIwLnBuZw==/original/%2B%2Fyxa9.png" alt="Featured image of post Step Sis Is Kinda Horny?! 继妹有点欲？！" /&gt;&lt;h1 id="step-sis-is-kinda-horny-v04-digitalewd"&gt;Step Sis Is Kinda Horny?! [v0.4] [DIGITALEWD]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://img.itch.zone/aW1hZ2UvMzUwMzQwNC8yNDQzNzAyMi5wbmc=/original/lH6ZMf.png"
 loading="lazy"
 alt="封面图"
@@ -9537,9 +9537,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>-u4ia- U4ia</title><link>https://luoqian29.github.io/p/u4ia/</link><pubDate>Mon, 06 Jul 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/u4ia/</guid><description>&lt;img src="https://pbs.twimg.com/media/HLBFG8ca0AE7e9o?format=jpg&amp;name=large" alt="Featured image of post -u4ia- U4ia" /&gt;&lt;h1 id="-u4ia--ep502p-driftygames"&gt;-u4ia- [Ep.5.02p] [DriftyGames]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>-u4ia- U4ia</title><link>https://luoqian29.github.io/p/u4ia/</link><pubDate>Mon, 06 Jul 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/u4ia/</guid><description>&lt;img src="https://pbs.twimg.com/media/HLBFG8ca0AE7e9o?format=jpg&amp;name=large" alt="Featured image of post -u4ia- U4ia" /&gt;&lt;h1 id="-u4ia--ep502p-driftygames"&gt;-u4ia- [Ep.5.02p] [DriftyGames]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/FkqltNBWAAEOKzN?format=jpg&amp;amp;name=large"
 loading="lazy"
 alt="封面图"
@@ -9716,9 +9716,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Slatford 斯莱特福德</title><link>https://luoqian29.github.io/p/slatford/</link><pubDate>Thu, 02 Jul 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/slatford/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzE5MjA0NTU4LnBuZw==/original/jlwPer.png" alt="Featured image of post Slatford 斯莱特福德" /&gt;&lt;h1 id="slatford-v003-aapek"&gt;Slatford [v0.03] [Aapek]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Slatford 斯莱特福德</title><link>https://luoqian29.github.io/p/slatford/</link><pubDate>Thu, 02 Jul 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/slatford/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzE5MjA0NTU4LnBuZw==/original/jlwPer.png" alt="Featured image of post Slatford 斯莱特福德" /&gt;&lt;h1 id="slatford-v003-aapek"&gt;Slatford [v0.03] [Aapek]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://img.itch.zone/aW1hZ2UvMjUxMDE0My8xODIyNjIyMi5wbmc=/original/pU94tj.png"
 loading="lazy"
 alt="封面图"
@@ -10126,9 +10126,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Shifting Stars 流转星辰</title><link>https://luoqian29.github.io/p/shiftingstars/</link><pubDate>Sat, 27 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/shiftingstars/</guid><description>&lt;img src="https://pbs.twimg.com/media/F7YLT2oXkAAGCb_?format=jpg&amp;name=4096x4096" alt="Featured image of post Shifting Stars 流转星辰" /&gt;&lt;h1 id="shifting-stars-v02-story-machine-studios"&gt;Shifting Stars [v0.2] [Story Machine Studios]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Shifting Stars 流转星辰</title><link>https://luoqian29.github.io/p/shiftingstars/</link><pubDate>Sat, 27 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/shiftingstars/</guid><description>&lt;img src="https://pbs.twimg.com/media/F7YLT2oXkAAGCb_?format=jpg&amp;name=4096x4096" alt="Featured image of post Shifting Stars 流转星辰" /&gt;&lt;h1 id="shifting-stars-v02-story-machine-studios"&gt;Shifting Stars [v0.2] [Story Machine Studios]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Gml5mo0aEAIo84k?format=jpg&amp;amp;name=large"
 loading="lazy"
 alt="封面图"
@@ -10275,9 +10275,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Etlina's Principle 艾特琳娜的规则</title><link>https://luoqian29.github.io/p/etlinasprinciple/</link><pubDate>Tue, 23 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/etlinasprinciple/</guid><description>&lt;img src="https://pbs.twimg.com/media/HLePZOwaUAIvHaB?format=jpg&amp;name=large" alt="Featured image of post Etlina's Principle 艾特琳娜的规则" /&gt;&lt;h1 id="etlinas-principle-v0050-public-pippoad"&gt;Etlina's Principle [v0.05.0 Public] [PipPoad]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Etlina's Principle 艾特琳娜的规则</title><link>https://luoqian29.github.io/p/etlinasprinciple/</link><pubDate>Tue, 23 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/etlinasprinciple/</guid><description>&lt;img src="https://pbs.twimg.com/media/HLePZOwaUAIvHaB?format=jpg&amp;name=large" alt="Featured image of post Etlina's Principle 艾特琳娜的规则" /&gt;&lt;h1 id="etlinas-principle-v0050-public-pippoad"&gt;Etlina's Principle [v0.05.0 Public] [PipPoad]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HLePZOwaUAIvHaB?format=jpg&amp;amp;name=large"
 loading="lazy"
 alt="封面图"
@@ -10524,9 +10524,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Artemis 阿尔忒弥斯</title><link>https://luoqian29.github.io/p/artemis/</link><pubDate>Sun, 14 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/artemis/</guid><description>&lt;img src="https://clan.fastly.steamstatic.com/images/43238082/3721617a6747b14f2a72552f5e8610b9104b38ae_960x311.jpg" alt="Featured image of post Artemis 阿尔忒弥斯" /&gt;&lt;h1 id="artemis-v07-digib"&gt;Artemis [v0.7] [digi.B]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Artemis 阿尔忒弥斯</title><link>https://luoqian29.github.io/p/artemis/</link><pubDate>Sun, 14 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/artemis/</guid><description>&lt;img src="https://clan.fastly.steamstatic.com/images/43238082/3721617a6747b14f2a72552f5e8610b9104b38ae_960x311.jpg" alt="Featured image of post Artemis 阿尔忒弥斯" /&gt;&lt;h1 id="artemis-v07-digib"&gt;Artemis [v0.7] [digi.B]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Fr2tsH-aMAA-6Q4?format=jpg&amp;amp;name=large"
 loading="lazy"
 alt="封面图"
@@ -10618,9 +10618,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Harem of Ankhutep 安库特普的后宫</title><link>https://luoqian29.github.io/p/haremofankhutep/</link><pubDate>Sun, 14 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/haremofankhutep/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzI0MzUxOTQzLnBuZw==/original/2DtE%2F1.png" alt="Featured image of post Harem of Ankhutep 安库特普的后宫" /&gt;&lt;h1 id="harem-of-ankhutep-v03-ahanubis"&gt;Harem of Ankhutep [v0.3] [AhaNubis]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Harem of Ankhutep 安库特普的后宫</title><link>https://luoqian29.github.io/p/haremofankhutep/</link><pubDate>Sun, 14 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/haremofankhutep/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzI0MzUxOTQzLnBuZw==/original/2DtE%2F1.png" alt="Featured image of post Harem of Ankhutep 安库特普的后宫" /&gt;&lt;h1 id="harem-of-ankhutep-v03-ahanubis"&gt;Harem of Ankhutep [v0.3] [AhaNubis]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://img.itch.zone/aW1nLzI0MzUxOTQzLnBuZw==/original/2DtE%2F1.png"
 loading="lazy"
 alt="封面图"
@@ -10713,9 +10713,9 @@ Stewie has failed to prevent his near-death experience and Stu must go back to t
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Bunny Hero Works Part-Time 重生之种马</title><link>https://luoqian29.github.io/p/bunnyheroworksparttime/</link><pubDate>Fri, 12 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/bunnyheroworksparttime/</guid><description>&lt;img src="https://d3ts7pb9ldoin4.cloudfront.net/uploads_v2/users/4585020/covers/f3c248bf-1923-46d4-8749-ba6a634fe8ff-1240x0_250x313_1604x301.png" alt="Featured image of post Bunny Hero Works Part-Time 重生之种马" /&gt;&lt;h1 id="bunny-hero-works-part-time-v01-bunify-studio"&gt;Bunny Hero Works Part-Time [v0.1] [Bunify Studio]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Bunny Hero Works Part-Time 重生之种马</title><link>https://luoqian29.github.io/p/bunnyheroworksparttime/</link><pubDate>Fri, 12 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/bunnyheroworksparttime/</guid><description>&lt;img src="https://d3ts7pb9ldoin4.cloudfront.net/uploads_v2/users/4585020/covers/f3c248bf-1923-46d4-8749-ba6a634fe8ff-1240x0_250x313_1604x301.png" alt="Featured image of post Bunny Hero Works Part-Time 重生之种马" /&gt;&lt;h1 id="bunny-hero-works-part-time-v01-bunify-studio"&gt;Bunny Hero Works Part-Time [v0.1] [Bunify Studio]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HKYH8VRWgAAWsLx?format=jpg&amp;amp;name=large"
 loading="lazy"
 alt="封面图"
@@ -10926,9 +10926,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Moonlight 月光</title><link>https://luoqian29.github.io/p/moonlight/</link><pubDate>Mon, 08 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/moonlight/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzIwNDkwNjY1LmpwZw==/original/l8fv94.jpg" alt="Featured image of post Moonlight 月光" /&gt;&lt;h1 id="moonlight-ep3-v00310-bigbat_productions"&gt;Moonlight [Ep.3 v0.03.10] [BigBat_Productions]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Moonlight 月光</title><link>https://luoqian29.github.io/p/moonlight/</link><pubDate>Mon, 08 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/moonlight/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzIwNDkwNjY1LmpwZw==/original/l8fv94.jpg" alt="Featured image of post Moonlight 月光" /&gt;&lt;h1 id="moonlight-ep3-v00310-bigbat_productions"&gt;Moonlight [Ep.3 v0.03.10] [BigBat_Productions]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4134910/8890c2aa786af41d55d949ac975fb3a039a24eae/ss_8890c2aa786af41d55d949ac975fb3a039a24eae.1920x1080.jpg?t=1779039741"
 loading="lazy"
 alt="封面图"
@@ -11086,9 +11086,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Kingdom of Lust 淫欲王国</title><link>https://luoqian29.github.io/p/kingdomoflustr/</link><pubDate>Sat, 06 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/kingdomoflustr/</guid><description>&lt;img src="https://pbs.twimg.com/media/HJimqFRaIAAHmYP?format=jpg&amp;name=large" alt="Featured image of post Kingdom of Lust 淫欲王国" /&gt;&lt;h1 id="kingdom-of-lust-v050-royal-fantasy"&gt;Kingdom of Lust [v0.5.0] [Royal Fantasy]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Kingdom of Lust 淫欲王国</title><link>https://luoqian29.github.io/p/kingdomoflustr/</link><pubDate>Sat, 06 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/kingdomoflustr/</guid><description>&lt;img src="https://pbs.twimg.com/media/HJimqFRaIAAHmYP?format=jpg&amp;name=large" alt="Featured image of post Kingdom of Lust 淫欲王国" /&gt;&lt;h1 id="kingdom-of-lust-v050-royal-fantasy"&gt;Kingdom of Lust [v0.5.0] [Royal Fantasy]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HJimqFRaIAAHmYP?format=jpg&amp;amp;name=large"
 loading="lazy"
 alt="封面图"
@@ -11172,9 +11172,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Kingdom of Lust 春心荡漾王国</title><link>https://luoqian29.github.io/p/kingdomoflust/</link><pubDate>Thu, 04 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/kingdomoflust/</guid><description>&lt;img src="https://pbs.twimg.com/media/HJasfWObUAA7ART?format=jpg&amp;name=large" alt="Featured image of post Kingdom of Lust 春心荡漾王国" /&gt;&lt;h1 id="kingdom-of-lust-v085-alienguy"&gt;Kingdom of Lust [v0.85] [Alienguy]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Kingdom of Lust 春心荡漾王国</title><link>https://luoqian29.github.io/p/kingdomoflust/</link><pubDate>Thu, 04 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/kingdomoflust/</guid><description>&lt;img src="https://pbs.twimg.com/media/HJasfWObUAA7ART?format=jpg&amp;name=large" alt="Featured image of post Kingdom of Lust 春心荡漾王国" /&gt;&lt;h1 id="kingdom-of-lust-v085-alienguy"&gt;Kingdom of Lust [v0.85] [Alienguy]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2118680/ss_b0f7ce42341cf5f9b3ecde417d44a20924a45449.1920x1080.jpg?t=1733936394"
 loading="lazy"
 alt="封面图"
@@ -11267,9 +11267,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Heart Problems 情感问题</title><link>https://luoqian29.github.io/p/heartproblems/</link><pubDate>Tue, 02 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/heartproblems/</guid><description>&lt;img src="https://pbs.twimg.com/media/HJzBkwGbIAABbkU?format=jpg&amp;name=4096x4096" alt="Featured image of post Heart Problems 情感问题" /&gt;&lt;h1 id="heart-problems-v010-xenorav"&gt;Heart Problems [v0.10] [Xenorav]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Heart Problems 情感问题</title><link>https://luoqian29.github.io/p/heartproblems/</link><pubDate>Tue, 02 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/heartproblems/</guid><description>&lt;img src="https://pbs.twimg.com/media/HJzBkwGbIAABbkU?format=jpg&amp;name=4096x4096" alt="Featured image of post Heart Problems 情感问题" /&gt;&lt;h1 id="heart-problems-v010-xenorav"&gt;Heart Problems [v0.10] [Xenorav]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HJzByPrbQAA9rjT?format=jpg&amp;amp;name=large"
 loading="lazy"
 alt="封面图"
@@ -11323,9 +11323,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>LA: Streets of Sorcery 魔法之街</title><link>https://luoqian29.github.io/p/streetsofsorcery/</link><pubDate>Tue, 02 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/streetsofsorcery/</guid><description>&lt;img src="https://clan.akamai.steamstatic.com/images/45802008/af90142b4da3a60879b8e5534047ec0068adc0f1_960x311.png" alt="Featured image of post LA: Streets of Sorcery 魔法之街" /&gt;&lt;h1 id="la-streets-of-sorcery-v18b-bear-in-the-night"&gt;LA: Streets of Sorcery [v1.8b] [Bear in the Night]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>LA: Streets of Sorcery 魔法之街</title><link>https://luoqian29.github.io/p/streetsofsorcery/</link><pubDate>Tue, 02 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/streetsofsorcery/</guid><description>&lt;img src="https://clan.akamai.steamstatic.com/images/45802008/af90142b4da3a60879b8e5534047ec0068adc0f1_960x311.png" alt="Featured image of post LA: Streets of Sorcery 魔法之街" /&gt;&lt;h1 id="la-streets-of-sorcery-v18b-bear-in-the-night"&gt;LA: Streets of Sorcery [v1.8b] [Bear in the Night]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3913950/15171d8f1619bc5bb965f0b54814820771f59121/ss_15171d8f1619bc5bb965f0b54814820771f59121.1920x1080.jpg?t=1777631156"
 loading="lazy"
 alt="封面图"
@@ -11406,9 +11406,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Ethereal Ties 虚幻的羁绊</title><link>https://luoqian29.github.io/p/etherealties/</link><pubDate>Mon, 01 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/etherealties/</guid><description>&lt;img src="https://pbs.twimg.com/media/HJJeubCboAAc8Jy?format=jpg&amp;name=large" alt="Featured image of post Ethereal Ties 虚幻的羁绊" /&gt;&lt;h1 id="ethereal-ties-holiday-special-v10-nevenvn"&gt;Ethereal Ties [Holiday Special v1.0] [NevenVN]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Ethereal Ties 虚幻的羁绊</title><link>https://luoqian29.github.io/p/etherealties/</link><pubDate>Mon, 01 Jun 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/etherealties/</guid><description>&lt;img src="https://pbs.twimg.com/media/HJJeubCboAAc8Jy?format=jpg&amp;name=large" alt="Featured image of post Ethereal Ties 虚幻的羁绊" /&gt;&lt;h1 id="ethereal-ties-holiday-special-v10-nevenvn"&gt;Ethereal Ties [Holiday Special v1.0] [NevenVN]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HJJeubCboAAc8Jy?format=jpg&amp;amp;name=large"
 loading="lazy"
 alt="封面图"
@@ -11488,9 +11488,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Apocalust 天欲启示录</title><link>https://luoqian29.github.io/p/apocalust/</link><pubDate>Sun, 31 May 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/apocalust/</guid><description>&lt;img src="https://pbs.twimg.com/media/HJEkjfqawAAJKl6?format=jpg&amp;name=4096x4096" alt="Featured image of post Apocalust 天欲启示录" /&gt;&lt;h1 id="apocalust-v009-psychodelusional"&gt;Apocalust [v0.09] [Psychodelusional]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Apocalust 天欲启示录</title><link>https://luoqian29.github.io/p/apocalust/</link><pubDate>Sun, 31 May 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/apocalust/</guid><description>&lt;img src="https://pbs.twimg.com/media/HJEkjfqawAAJKl6?format=jpg&amp;name=4096x4096" alt="Featured image of post Apocalust 天欲启示录" /&gt;&lt;h1 id="apocalust-v009-psychodelusional"&gt;Apocalust [v0.09] [Psychodelusional]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/G15D0l3agAAVKuM?format=jpg&amp;amp;name=4096x4096"
 loading="lazy"
 alt="封面图"
@@ -11575,9 +11575,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Shadows of Desire 欲望之影（福臭者联盟）</title><link>https://luoqian29.github.io/p/shadowsofdesire/</link><pubDate>Sun, 31 May 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/shadowsofdesire/</guid><description>&lt;img src="https://pbs.twimg.com/media/HJFvsXFaUAEnyKC?format=jpg&amp;name=4096x4096" alt="Featured image of post Shadows of Desire 欲望之影（福臭者联盟）" /&gt;&lt;h1 id="shadows-of-desire-v095-shamantr"&gt;Shadows of Desire [v0.9.5] [Shamantr]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Shadows of Desire 欲望之影（福臭者联盟）</title><link>https://luoqian29.github.io/p/shadowsofdesire/</link><pubDate>Sun, 31 May 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/shadowsofdesire/</guid><description>&lt;img src="https://pbs.twimg.com/media/HJFvsXFaUAEnyKC?format=jpg&amp;name=4096x4096" alt="Featured image of post Shadows of Desire 欲望之影（福臭者联盟）" /&gt;&lt;h1 id="shadows-of-desire-v095-shamantr"&gt;Shadows of Desire [v0.9.5] [Shamantr]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HJFvsXFaUAEnyKC?format=jpg&amp;amp;name=4096x4096"
 loading="lazy"
 alt="封面图"
@@ -11665,9 +11665,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>The Headmaster 校长先生</title><link>https://luoqian29.github.io/p/theheadmaster/</link><pubDate>Sat, 30 May 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/theheadmaster/</guid><description>&lt;img src="https://pbs.twimg.com/media/HJF1mNYbEAA4Jec?format=jpg&amp;name=large" alt="Featured image of post The Headmaster 校长先生" /&gt;&lt;h1 id="the-headmaster-v01732-altos-and-herdone"&gt;The Headmaster [v0.17.3.2] [Altos and Herdone]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>The Headmaster 校长先生</title><link>https://luoqian29.github.io/p/theheadmaster/</link><pubDate>Sat, 30 May 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/theheadmaster/</guid><description>&lt;img src="https://pbs.twimg.com/media/HJF1mNYbEAA4Jec?format=jpg&amp;name=large" alt="Featured image of post The Headmaster 校长先生" /&gt;&lt;h1 id="the-headmaster-v01732-altos-and-herdone"&gt;The Headmaster [v0.17.3.2] [Altos and Herdone]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://img.itch.zone/aW1nLzE3ODQxMzA4LnBuZw==/original/Tgxq8r.png"
 loading="lazy"
 alt="封面图"
@@ -11771,9 +11771,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Rock the Rim 篮板狂潮</title><link>https://luoqian29.github.io/p/rocktherim/</link><pubDate>Sun, 24 May 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/rocktherim/</guid><description>&lt;img src="https://cdn-public.oppaiman.com/cover-photos/waifuzstudio.jpg" alt="Featured image of post Rock the Rim 篮板狂潮" /&gt;&lt;h1 id="rock-the-rim-s1-ep1-p1-rwa-studios"&gt;Rock the Rim [S1 Ep.1 P1] [RWA Studios]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Rock the Rim 篮板狂潮</title><link>https://luoqian29.github.io/p/rocktherim/</link><pubDate>Sun, 24 May 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/rocktherim/</guid><description>&lt;img src="https://cdn-public.oppaiman.com/cover-photos/waifuzstudio.jpg" alt="Featured image of post Rock the Rim 篮板狂潮" /&gt;&lt;h1 id="rock-the-rim-s1-ep1-p1-rwa-studios"&gt;Rock the Rim [S1 Ep.1 P1] [RWA Studios]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://clan.akamai.steamstatic.com/images//45548146/6248952288cd3c31152b989f3b851f8aa3af60de.png"
 loading="lazy"
 alt="封面图"
@@ -11866,9 +11866,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Lesson in Loyalty 忠诚的教训</title><link>https://luoqian29.github.io/p/lessoninloyalty/</link><pubDate>Thu, 21 May 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/lessoninloyalty/</guid><description>&lt;img src="https://pbs.twimg.com/profile_banners/1693304160869838849/1692550465/1500x500" alt="Featured image of post Lesson in Loyalty 忠诚的教训" /&gt;&lt;h1 id="lesson-in-loyalty-ch7-fix-rwa-studios"&gt;Lesson in Loyalty [Ch.7 Fix] [RWA Studios]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Lesson in Loyalty 忠诚的教训</title><link>https://luoqian29.github.io/p/lessoninloyalty/</link><pubDate>Thu, 21 May 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/lessoninloyalty/</guid><description>&lt;img src="https://pbs.twimg.com/profile_banners/1693304160869838849/1692550465/1500x500" alt="Featured image of post Lesson in Loyalty 忠诚的教训" /&gt;&lt;h1 id="lesson-in-loyalty-ch7-fix-rwa-studios"&gt;Lesson in Loyalty [Ch.7 Fix] [RWA Studios]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://cdn-uploads.oppaiman.com/game-page/about/5ca149ea3fe74b8b36f3ad8d0cb999c12f29f63964f004e9bdf1eca6cf4afdcc.gif"
 loading="lazy"
 alt="封面图"
@@ -12008,9 +12008,9 @@ However, everything changes when a woman named Sarah visits him and opens up a n
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Time Heals 时间会治愈一切</title><link>https://luoqian29.github.io/p/timeheals/</link><pubDate>Fri, 15 May 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/timeheals/</guid><description>&lt;img src="https://pbs.twimg.com/media/HJF4D1oa4AAMWla?format=jpg&amp;name=large" alt="Featured image of post Time Heals 时间会治愈一切" /&gt;&lt;h1 id="time-heals-ch1-p2-owls"&gt;Time Heals [Ch.1 P2] [Owl's]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Time Heals 时间会治愈一切</title><link>https://luoqian29.github.io/p/timeheals/</link><pubDate>Fri, 15 May 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/timeheals/</guid><description>&lt;img src="https://pbs.twimg.com/media/HJF4D1oa4AAMWla?format=jpg&amp;name=large" alt="Featured image of post Time Heals 时间会治愈一切" /&gt;&lt;h1 id="time-heals-ch1-p2-owls"&gt;Time Heals [Ch.1 P2] [Owl's]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://clan.fastly.steamstatic.com/images//45587837/25a2151e26353705ebd9b75a9970a1f8e3bb788e.png"
 loading="lazy"
 alt="封面图"
@@ -12082,9 +12082,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Prince of Suburbia 郊区之子</title><link>https://luoqian29.github.io/p/princeofsuburbia/</link><pubDate>Thu, 14 May 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/princeofsuburbia/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzEwMTMwNTYyLnBuZw==/original/pVj2p4.png" alt="Featured image of post Prince of Suburbia 郊区之子" /&gt;&lt;h1 id="prince-of-suburbia-v135-p1---p2--dlc-vim-studios"&gt;Prince of Suburbia [v1.3.5 P1 - P2 + DLC] [ViM Studios]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Prince of Suburbia 郊区之子</title><link>https://luoqian29.github.io/p/princeofsuburbia/</link><pubDate>Thu, 14 May 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/princeofsuburbia/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzEwMTMwNTYyLnBuZw==/original/pVj2p4.png" alt="Featured image of post Prince of Suburbia 郊区之子" /&gt;&lt;h1 id="prince-of-suburbia-v135-p1---p2--dlc-vim-studios"&gt;Prince of Suburbia [v1.3.5 P1 - P2 + DLC] [ViM Studios]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://img.itch.zone/aW1nLzEwMTMwNTYyLnBuZw==/original/pVj2p4.png"
 loading="lazy"
 alt="封面图"
@@ -12219,9 +12219,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Package Perfect 完美身体</title><link>https://luoqian29.github.io/p/packageperfect/</link><pubDate>Tue, 12 May 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/packageperfect/</guid><description>&lt;img src="https://pbs.twimg.com/media/HJF75TsaUAAKh6f?format=jpg&amp;name=large" alt="Featured image of post Package Perfect 完美身体" /&gt;&lt;h1 id="package-perfect-v10-ch1-lewtopia"&gt;Package Perfect [v1.0 Ch.1] [Lewtopia]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Package Perfect 完美身体</title><link>https://luoqian29.github.io/p/packageperfect/</link><pubDate>Tue, 12 May 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/packageperfect/</guid><description>&lt;img src="https://pbs.twimg.com/media/HJF75TsaUAAKh6f?format=jpg&amp;name=large" alt="Featured image of post Package Perfect 完美身体" /&gt;&lt;h1 id="package-perfect-v10-ch1-lewtopia"&gt;Package Perfect [v1.0 Ch.1] [Lewtopia]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HJF8DZhaoAAAcQz?format=jpg&amp;amp;name=4096x4096"
 loading="lazy"
 alt="封面图"
@@ -12382,9 +12382,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Apocalypse 2059 启示录2059</title><link>https://luoqian29.github.io/p/apocalypse2059/</link><pubDate>Sun, 03 May 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/apocalypse2059/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzE5MTE5ODEzLnBuZw==/original/27uEPU.png" alt="Featured image of post Apocalypse 2059 启示录2059" /&gt;&lt;h1 id="apocalypse-2059-v03-special-bigh4ndinc"&gt;Apocalypse 2059 [v0.3 Special] [BigH4nd.Inc]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Apocalypse 2059 启示录2059</title><link>https://luoqian29.github.io/p/apocalypse2059/</link><pubDate>Sun, 03 May 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/apocalypse2059/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzE5MTE5ODEzLnBuZw==/original/27uEPU.png" alt="Featured image of post Apocalypse 2059 启示录2059" /&gt;&lt;h1 id="apocalypse-2059-v03-special-bigh4ndinc"&gt;Apocalypse 2059 [v0.3 Special] [BigH4nd.Inc]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://img.itch.zone/aW1hZ2UvMzIwMTM2My8yMTY5NTg1MS5wbmc=/original/GDH6IO.png"
 loading="lazy"
 alt="封面图"
@@ -12469,9 +12469,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Ripples 涟漪</title><link>https://luoqian29.github.io/p/ripples/</link><pubDate>Mon, 27 Apr 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/ripples/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzI3MjI2MjMxLnBuZw==/original/yib84r.png" alt="Featured image of post Ripples 涟漪" /&gt;&lt;h1 id="ripples-v0922-jestur"&gt;Ripples [v0.9.22] [Jestur]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Ripples 涟漪</title><link>https://luoqian29.github.io/p/ripples/</link><pubDate>Mon, 27 Apr 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/ripples/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzI3MjI2MjMxLnBuZw==/original/yib84r.png" alt="Featured image of post Ripples 涟漪" /&gt;&lt;h1 id="ripples-v0922-jestur"&gt;Ripples [v0.9.22] [Jestur]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/FTpUVaEX0AMghHJ?format=jpg&amp;amp;name=large"
 loading="lazy"
 alt="封面图"
@@ -12656,9 +12656,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Deliverance 峰回路转</title><link>https://luoqian29.github.io/p/deliverance/</link><pubDate>Mon, 20 Apr 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/deliverance/</guid><description>&lt;img src="https://pbs.twimg.com/profile_banners/1601184342125993987/1707391707/1500x500" alt="Featured image of post Deliverance 峰回路转" /&gt;&lt;h1 id="deliverance-final-1thousand"&gt;Deliverance [Final] [1Thousand]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Deliverance 峰回路转</title><link>https://luoqian29.github.io/p/deliverance/</link><pubDate>Mon, 20 Apr 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/deliverance/</guid><description>&lt;img src="https://pbs.twimg.com/profile_banners/1601184342125993987/1707391707/1500x500" alt="Featured image of post Deliverance 峰回路转" /&gt;&lt;h1 id="deliverance-final-1thousand"&gt;Deliverance [Final] [1Thousand]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/G-EBw7kWwAAg57q?format=jpg&amp;amp;name=large"
 loading="lazy"
 alt="封面图"
@@ -12745,9 +12745,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Life's Payback 生命的回报</title><link>https://luoqian29.github.io/p/lifespayback/</link><pubDate>Mon, 20 Apr 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/lifespayback/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzIwMzU1MjkxLnBuZw==/original/b2QhKG.png" alt="Featured image of post Life's Payback 生命的回报" /&gt;&lt;h1 id="lifes-payback-v24-vinkawa"&gt;Life's Payback [v2.4] [Vinkawa]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Life's Payback 生命的回报</title><link>https://luoqian29.github.io/p/lifespayback/</link><pubDate>Mon, 20 Apr 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/lifespayback/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzIwMzU1MjkxLnBuZw==/original/b2QhKG.png" alt="Featured image of post Life's Payback 生命的回报" /&gt;&lt;h1 id="lifes-payback-v24-vinkawa"&gt;Life's Payback [v2.4] [Vinkawa]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://img.itch.zone/aW1nLzIwMzU1MjkxLnBuZw==/original/b2QhKG.png"
 loading="lazy"
 alt="封面图"
@@ -12889,9 +12889,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>A.O.A. Academy AOA学院</title><link>https://luoqian29.github.io/p/aoaacademy/</link><pubDate>Sat, 04 Apr 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/aoaacademy/</guid><description>&lt;img src="https://pbs.twimg.com/media/FbLgjWQaIAEJMnB?format=jpg&amp;name=4096x4096" alt="Featured image of post A.O.A. Academy AOA学院" /&gt;&lt;h1 id="aoa-academy-ch5-gold-tlggames"&gt;A.O.A. Academy [Ch.5 Gold] [TLGGAMES]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>A.O.A. Academy AOA学院</title><link>https://luoqian29.github.io/p/aoaacademy/</link><pubDate>Sat, 04 Apr 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/aoaacademy/</guid><description>&lt;img src="https://pbs.twimg.com/media/FbLgjWQaIAEJMnB?format=jpg&amp;name=4096x4096" alt="Featured image of post A.O.A. Academy AOA学院" /&gt;&lt;h1 id="aoa-academy-ch5-gold-tlggames"&gt;A.O.A. Academy [Ch.5 Gold] [TLGGAMES]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Fcf3L6uXkAIbOQt?format=jpg&amp;amp;name=4096x4096"
 loading="lazy"
 alt="封面图"
@@ -12976,9 +12976,9 @@ alt="封面图"
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>MILF Secrets 熟不可言</title><link>https://luoqian29.github.io/p/milfsecrets/</link><pubDate>Sun, 22 Mar 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/milfsecrets/</guid><description>&lt;img src="https://pbs.twimg.com/profile_banners/844634591147315201/1700418161/1500x500" alt="Featured image of post MILF Secrets 熟不可言" /&gt;&lt;h1 id="milf-secrets-v01-astaros-3d"&gt;MILF Secrets [v0.1] [Astaros 3D]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>MILF Secrets 熟不可言</title><link>https://luoqian29.github.io/p/milfsecrets/</link><pubDate>Sun, 22 Mar 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/milfsecrets/</guid><description>&lt;img src="https://pbs.twimg.com/profile_banners/844634591147315201/1700418161/1500x500" alt="Featured image of post MILF Secrets 熟不可言" /&gt;&lt;h1 id="milf-secrets-v01-astaros-3d"&gt;MILF Secrets [v0.1] [Astaros 3D]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/GB0jELhXgAAWeQa?format=jpg&amp;amp;name=large"
 loading="lazy"
 alt="封面图"
@@ -13030,9 +13030,9 @@ This v0.1 introduces the world, the tension, and the first steps into the story.
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="reading-details-card"&gt;
-&lt;div class="reading-details-card-header"&gt;PS：关于 AI 幻觉与人工校对&lt;/div&gt;
+&lt;div class="reading-details-card-header"&gt;AI 幻觉与人工校对&lt;/div&gt;
 &lt;div class="reading-details-card-body"&gt;
-&lt;p&gt;由于 AI 会出现&lt;strong&gt;幻觉&lt;/strong&gt;，文本上下文中，偶尔会出现人名&lt;strong&gt;翻译误差&lt;/strong&gt;、&lt;strong&gt;中英文&lt;/strong&gt;夹杂、以及&lt;strong&gt;突兀文风&lt;/strong&gt;的句子。&lt;/p&gt;</description></item><item><title>Jason, Coming of Age 杰森的成年之路</title><link>https://luoqian29.github.io/p/jasoncomingofage/</link><pubDate>Mon, 16 Mar 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/jasoncomingofage/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzE4NTE0MzQzLmpwZw==/original/tU5a3B.jpg" alt="Featured image of post Jason, Coming of Age 杰森的成年之路" /&gt;&lt;h1 id="jason-coming-of-age-v176-s-coeurdecochon"&gt;Jason, Coming of Age [v1.7.6-s] [CoeurDeCochon]
+&lt;p&gt;AI 难免有&lt;strong&gt;幻觉&lt;/strong&gt;，偶尔会出现人名误差、中英夹杂或句子突兀。落谦一个人精力有限，目前主要统一&lt;strong&gt;主要角色名&lt;/strong&gt;，顺手改一些明显的专有名词；至于小名、昵称，以及 &lt;strong&gt;sister、brother&lt;/strong&gt; 这类一词多义的称谓，只能边玩边修。&lt;/p&gt;</description></item><item><title>Jason, Coming of Age 杰森的成年之路</title><link>https://luoqian29.github.io/p/jasoncomingofage/</link><pubDate>Mon, 16 Mar 2026 00:00:00 +0800</pubDate><guid>https://luoqian29.github.io/p/jasoncomingofage/</guid><description>&lt;img src="https://img.itch.zone/aW1nLzE4NTE0MzQzLmpwZw==/original/tU5a3B.jpg" alt="Featured image of post Jason, Coming of Age 杰森的成年之路" /&gt;&lt;h1 id="jason-coming-of-age-v176-s-coeurdecochon"&gt;Jason, Coming of Age [v1.7.6-s] [CoeurDeCochon]
 &lt;/h1&gt;&lt;p&gt;&lt;img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3165830/ss_3d5b48288f86e819032ac99ddf1e92ebdee228f0.1920x1080.jpg?t=1763963590"
 loading="lazy"
 alt="封面图"
